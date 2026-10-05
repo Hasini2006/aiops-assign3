@@ -1,0 +1,1956 @@
+
+top - 08:19:31 up 13:04,  1 user,  load average: 1.77, 4.33, 4.28
+Tasks: 272 total,   2 running, 270 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.9 us,  9.8 sy,  0.0 ni, 86.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   7207.1 free,   5577.6 used,   3699.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.  10373.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1510 sree-ha+  20   0 5726960 893172 254904 S  50.0   5.5  58:28.39 gnome-shell
+  96901 root      20   0       0      0      0 I   8.3   0.0   0:10.38 kworker/0:1-events
+ 133779 sree-ha+  20   0  369280  93420  45212 S   8.3   0.6   0:01.37 python3
+      1 root      20   0   23308  13692   8640 S   0.0   0.1   0:06.99 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.03 kthreadd
+
+top - 08:19:32 up 13:04,  1 user,  load average: 1.77, 4.33, 4.28
+Tasks: 272 total,   2 running, 270 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.0 us,  3.1 sy,  0.0 ni, 92.1 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :  15950.9 total,   7207.1 free,   5577.6 used,   3699.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.  10373.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1510 sree-ha+  20   0 5705616 893172 254904 S  12.9   5.5  58:28.52 gnome-shell
+ 134085 sree-ha+  20   0 2225148 123232  50264 S   2.0   0.8   0:01.50 ray::DashboardA
+ 134321 sree-ha+  20   0 2223104 121192  50264 S   2.0   0.7   0:01.21 ray::DashboardA
+   1311 sree-ha+   9 -11  119048  15372   8280 S   1.0   0.1   0:02.72 pipewire
+   2204 sree-ha+  20   0  837304  82192  61844 S   1.0   0.5   1:07.34 gnome-terminal-
+
+top - 08:19:33 up 13:04,  1 user,  load average: 1.87, 4.30, 4.28
+Tasks: 276 total,   6 running, 270 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 35.2 us, 24.2 sy,  0.0 ni, 39.5 id,  0.5 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   7207.1 free,   5577.6 used,   3699.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.  10373.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134669 sree-ha+  35  15 2148972  85452  42232 R  52.5   0.5   0:00.53 ray::IDLE
+ 134628 sree-ha+  20   0 4089280 207376  89000 S  45.5   1.3   0:01.92 python
+ 134673 sree-ha+  20   0  103996  68380  29580 R  42.6   0.4   0:00.43 python3
+ 134674 sree-ha+  20   0  989836  75444  35932 R  42.6   0.5   0:00.43 ray::IDLE
+   1510 sree-ha+  20   0 5726960 893172 254904 S  16.8   5.5  58:28.69 gnome-shell
+
+top - 08:19:34 up 13:04,  1 user,  load average: 1.87, 4.30, 4.28
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.2 us, 21.5 sy, 42.4 ni, 20.5 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   6808.5 free,   5975.0 used,   3700.9 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   9975.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134699 sree-ha+  35  15 3351824 177568  81208 R  96.0   1.1   0:00.98 ray::_StatsActo
+ 134674 sree-ha+  35  15 5426592 203352  88116 S  86.1   1.2   0:01.30 ray::IDLE
+ 134669 sree-ha+  35  15 3583396 187304  81820 S  68.3   1.1   0:01.22 ray::_Autoscali
+   1510 sree-ha+  20   0 5705616 893172 254904 S   9.9   5.5  58:28.79 gnome-shell
+ 131005 sree-ha+  20   0 2637296 169276  98204 S   7.9   1.0   0:03.72 Isolated Web Co
+
+top - 08:19:35 up 13:04,  1 user,  load average: 1.87, 4.30, 4.28
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 20.4 us, 18.8 sy, 27.8 ni, 32.5 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   6808.5 free,   5975.0 used,   3700.9 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   9975.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 5188152 178816  81220 R  99.0   1.1   0:01.05 ray::MapBatches
+ 134795 sree-ha+  35  15 4048820 159680  77940 R  76.2   1.0   0:00.81 ray::IDLE
+ 134673 sree-ha+  35  15 4118716 155804  77304 R  33.7   1.0   0:00.81 ray::IDLE
+ 134085 sree-ha+  20   0 2225572 123984  50328 S  13.9   0.8   0:01.64 ray::DashboardA
+ 134699 sree-ha+  35  15 3357484 182948  81800 S   9.9   1.1   0:01.08 ray::_StatsActo
+
+top - 08:19:36 up 13:04,  1 user,  load average: 1.87, 4.30, 4.28
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.3 us, 15.5 sy, 28.4 ni, 47.0 id,  0.3 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   6808.5 free,   5975.0 used,   3700.9 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   9975.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 5496592 342072  91896 S  91.1   2.1   0:01.73 ray::MapBatches
+ 134673 sree-ha+  35  15 5270964 191688  86100 S  39.6   1.2   0:01.21 ray::IDLE
+   1510 sree-ha+  20   0 5705616 893164 254904 S  19.8   5.5  58:29.03 gnome-shell
+ 134794 sree-ha+  35  15 5271488 191760  86096 S  15.8   1.2   0:01.21 ray::IDLE
+ 134628 sree-ha+  20   0 4115072 209880  89504 S  11.9   1.3   0:02.17 python
+
+top - 08:19:37 up 13:04,  1 user,  load average: 1.87, 4.30, 4.28
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.1 us, 48.5 sy, 16.2 ni, 28.4 id,  0.3 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   5632.5 free,   6957.1 used,   3895.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   8993.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 5496656 620804  92216 R  89.1   3.8   0:02.63 ray::MapBatches
+ 134794 sree-ha+  35  15 5496516 296848  91900 S  50.5   1.8   0:01.72 ray::MapBatches
+ 134673 sree-ha+  35  15 5496504 292716  91904 S  48.5   1.8   0:01.70 ray::MapBatches
+ 134674 sree-ha+  35  15 5505380 282348  94336 S  40.6   1.7   0:01.79 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 893164 254904 S  10.9   5.5  58:29.14 gnome-shell
+
+top - 08:19:38 up 13:04,  1 user,  load average: 2.76, 4.45, 4.32
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.1 us, 74.4 sy, 18.2 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   5632.5 free,   6957.1 used,   3895.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   8993.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 5579236 462968  94400 S  90.2   2.8   0:02.71 ray::MapBatches
+ 134673 sree-ha+  35  15 5570360 427864  91968 S  88.2   2.6   0:02.60 ray::MapBatches
+ 134795 sree-ha+  35  15 5496656 797904  92344 R  87.3   4.9   0:03.52 ray::MapBatches
+ 134794 sree-ha+  35  15 5496516 406516  91964 S  79.4   2.5   0:02.53 ray::MapBatches
+ 131005 sree-ha+  20   0 2640368 172648  98204 S  16.7   1.1   0:03.90 Isolated Web Co
+
+top - 08:19:39 up 13:04,  1 user,  load average: 2.76, 4.45, 4.32
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.4 us, 80.3 sy,  8.9 ni,  1.0 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   5632.5 free,   6957.1 used,   3895.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   8993.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 5579236 509864  91392 R  88.1   3.1   0:03.60 ray::MapBatches
+ 134795 sree-ha+  35  15 6545232 875036  89400 R  84.2   5.4   0:04.37 ray::MapBatches
+ 134673 sree-ha+  35  15 5570360 509140  89216 R  81.2   3.1   0:03.42 ray::MapBatches
+ 134794 sree-ha+  35  15 5496580 469504  89020 S  75.2   2.9   0:03.29 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892524 254264 S  17.8   5.5  58:29.33 gnome-shell
+
+top - 08:19:40 up 13:04,  1 user,  load average: 2.76, 4.45, 4.32
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.7 us, 78.3 sy, 10.7 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   4515.3 free,   8075.2 used,   3895.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7875.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6619024 956472  89400 R  87.3   5.9   0:05.26 ray::MapBatches
+ 134794 sree-ha+  35  15 5570372 551636  89212 R  83.3   3.4   0:04.14 ray::MapBatches
+ 134673 sree-ha+  35  15 5570424 567392  89344 D  82.4   3.5   0:04.26 ray::MapBatches
+ 134674 sree-ha+  35  15 5579236 574572  91392 D  80.4   3.5   0:04.42 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892396 254136 S  18.6   5.5  58:29.52 gnome-shell
+
+top - 08:19:42 up 13:04,  1 user,  load average: 2.76, 4.45, 4.32
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.2 us, 68.3 sy, 25.0 ni,  0.0 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   4515.3 free,   8075.2 used,   3895.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7875.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 5579300 726892  91328 R  88.5   4.5   0:05.34 ray::MapBatches
+ 134794 sree-ha+  35  15 5570372 658876  89276 R  87.5   4.0   0:05.05 ray::MapBatches
+ 134673 sree-ha+  35  15 5570424 699028  89280 R  83.7   4.3   0:05.13 ray::MapBatches
+ 134795 sree-ha+  35  15 6619024 563832  89400 S  81.7   3.5   0:06.11 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 207768  86560 S   6.7   1.3   0:02.41 python
+
+top - 08:19:43 up 13:04,  1 user,  load average: 2.76, 4.45, 4.32
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.2 us, 57.9 sy, 25.6 ni,  0.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   4085.6 free,   8504.1 used,   3895.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7446.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 5570372 798200  89276 R  81.7   4.9   0:05.90 ray::MapBatches
+ 134673 sree-ha+  35  15 5570424 804600  89280 R  77.9   4.9   0:05.94 ray::MapBatches
+ 134674 sree-ha+  35  15 5579300 803748  91456 R  70.2   4.9   0:06.07 ray::MapBatches
+ 134795 sree-ha+  35  15 6619024 647800  89400 S  61.5   4.0   0:06.75 ray::MapBatches
+ 131005 sree-ha+  20   0 2641392 171428  98204 S  35.6   1.0   0:04.28 Isolated Web Co
+
+top - 08:19:44 up 13:04,  1 user,  load average: 2.94, 4.46, 4.33
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.2 us, 77.5 sy, 16.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   4085.6 free,   8504.1 used,   3895.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7446.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6701668 990200  91520 S  91.3   6.1   0:07.01 ray::MapBatches
+ 134673 sree-ha+  35  15 6692792 961180  89408 R  88.3   5.9   0:06.85 ray::MapBatches
+ 134794 sree-ha+  35  15 5570436 927428  89404 R  87.4   5.7   0:06.80 ray::MapBatches
+ 134795 sree-ha+  35  15 6619024 707076  89400 S  81.6   4.3   0:07.59 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892268 254008 S  12.6   5.5  58:29.65 gnome-shell
+
+top - 08:19:45 up 13:04,  1 user,  load average: 2.94, 4.46, 4.33
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 18.3 us, 52.7 sy, 28.5 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   4085.6 free,   8504.1 used,   3895.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7446.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6701668 661184  91520 S  85.3   4.0   0:07.88 ray::MapBatches
+ 134673 sree-ha+  35  15 6692856   1.0g  89472 S  78.4   6.6   0:07.65 ray::MapBatches
+ 134794 sree-ha+  35  15 6619012   1.0g  89404 R  69.6   6.5   0:07.51 ray::MapBatches
+ 134795 sree-ha+  35  15 6619024 704584  89400 S  64.7   4.3   0:08.25 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892276 254008 R  58.8   5.5  58:30.25 gnome-shell
+
+top - 08:19:46 up 13:04,  1 user,  load average: 2.94, 4.46, 4.33
+Tasks: 278 total,   7 running, 271 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 26.1 us, 35.5 sy, 38.2 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   3400.7 free,   9188.5 used,   3895.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6762.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6692804 865128  89468 S  77.7   5.3   0:08.31 ray::MapBatches
+ 134674 sree-ha+  35  15 6701668   1.0g  91520 S  71.8   6.3   0:08.62 ray::MapBatches
+ 134795 sree-ha+  35  15 6692816 915808  89400 S  71.8   5.6   0:08.99 ray::MapBatches
+ 134673 sree-ha+  35  15 6692856 843332  89472 S  64.1   5.2   0:08.31 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892348 254008 S  36.9   5.5  58:30.63 gnome-shell
+
+top - 08:19:47 up 13:04,  1 user,  load average: 2.94, 4.46, 4.33
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 39.9 us, 25.3 sy, 34.2 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   3400.7 free,   9188.5 used,   3895.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6762.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1510 sree-ha+  20   0 5726960 892276 254008 S  81.4   5.5  58:31.55 gnome-shell
+ 134673 sree-ha+  35  15 6692856   1.0g  89472 S  58.4   6.5   0:08.97 ray::MapBatches
+ 134674 sree-ha+  35  15 6701668 981.0m  91520 S  52.2   6.1   0:09.21 ray::MapBatches
+ 134795 sree-ha+  35  15 6692816 975816  89656 R  46.9   6.0   0:09.52 ray::MapBatches
+ 130278 sree-ha+  20   0 3585780 624100 279548 S  35.4   3.8   1:03.79 firefox
+
+top - 08:19:48 up 13:04,  1 user,  load average: 2.94, 4.46, 4.33
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 22.9 us, 46.0 sy, 30.7 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   3400.7 free,   9188.5 used,   3895.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6762.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6692816 728888  89720 S  72.3   4.5   0:10.33 ray::MapBatches
+ 134794 sree-ha+  35  15 6692804   1.0g  89468 S  65.2   6.6   0:09.40 ray::MapBatches
+ 134674 sree-ha+  35  15 6701668 954644  91776 S  61.6   5.8   0:09.90 ray::MapBatches
+ 134673 sree-ha+  35  15 6692856   1.0g  89472 S  51.8   6.5   0:09.55 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892276 254008 S  50.9   5.5  58:32.12 gnome-shell
+
+top - 08:19:49 up 13:04,  1 user,  load average: 3.26, 4.50, 4.34
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 41.7 us, 31.7 sy, 25.9 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   3173.0 free,   9410.9 used,   3895.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6540.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 131005 sree-ha+  20   0 2679288 209440  98788 S  86.2   1.3   0:05.63 Isolated Web Co
+   1510 sree-ha+  20   0 5726960 892276 254008 S  54.1   5.5  58:32.71 gnome-shell
+ 130278 sree-ha+  20   0 3584804 623852 279548 S  48.6   3.8   1:04.84 firefox
+ 134674 sree-ha+  35  15 6701668 735516  91776 S  47.7   4.5   0:10.42 ray::MapBatches
+ 134673 sree-ha+  35  15 6692856   1.0g  89792 S  35.8   6.5   0:09.94 ray::MapBatches
+
+top - 08:19:50 up 13:04,  1 user,  load average: 3.26, 4.50, 4.34
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 30.7 us, 35.9 sy, 33.2 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   3173.0 free,   9410.9 used,   3895.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6540.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6692804   1.2g  89788 R  61.8   7.5   0:10.33 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892280 254008 S  58.8   5.5  58:33.31 gnome-shell
+ 134795 sree-ha+  35  15 6713872   1.1g  89720 R  58.8   6.9   0:11.31 ray::MapBatches
+ 134673 sree-ha+  35  15 6692856 845748  89792 S  57.8   5.2   0:10.53 ray::MapBatches
+ 134674 sree-ha+  35  15 6701668 929208  91776 S  47.1   5.7   0:10.90 ray::MapBatches
+
+top - 08:19:51 up 13:04,  1 user,  load average: 3.26, 4.50, 4.34
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 28.3 us, 47.2 sy, 23.3 ni,  0.9 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   3173.0 free,   9410.9 used,   3895.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6540.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1510 sree-ha+  20   0 5705616 892280 254008 S  81.7   5.5  58:34.16 gnome-shell
+ 134673 sree-ha+  35  15 6692856   1.0g  89792 S  65.4   6.5   0:11.21 ray::MapBatches
+ 134794 sree-ha+  35  15 6692804 760228  89788 S  57.7   4.7   0:10.93 ray::MapBatches
+ 134674 sree-ha+  35  15 6701668   1.0g  91776 R  53.8   6.7   0:11.46 ray::MapBatches
+ 134795 sree-ha+  35  15 6696972 884140  89720 S  45.2   5.4   0:11.78 ray::MapBatches
+
+top - 08:19:52 up 13:04,  1 user,  load average: 3.26, 4.50, 4.34
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.0 us, 36.6 sy, 39.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2944.6 free,   9638.9 used,   3895.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6312.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6705472 927740  91776 S  63.8   5.7   0:12.13 ray::MapBatches
+ 134673 sree-ha+  35  15 6790080 989948  89792 R  59.0   6.1   0:11.83 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892280 254008 S  53.3   5.5  58:34.72 gnome-shell
+ 134794 sree-ha+  35  15 6692804 892716  89788 S  53.3   5.5   0:11.49 ray::MapBatches
+ 134795 sree-ha+  35  15 6696972   1.0g  89720 S  48.6   6.5   0:12.29 ray::MapBatches
+
+top - 08:19:53 up 13:04,  1 user,  load average: 3.26, 4.50, 4.34
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 23.6 us, 43.2 sy, 32.9 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   2944.6 free,   9638.9 used,   3895.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6312.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1510 sree-ha+  20   0 5705616 892280 254008 R  65.4   5.5  58:35.40 gnome-shell
+ 134794 sree-ha+  35  15 6692804   1.1g  89788 S  64.4   6.9   0:12.16 ray::MapBatches
+ 134795 sree-ha+  35  15 6696972   1.1g  89720 S  64.4   7.0   0:12.96 ray::MapBatches
+ 134673 sree-ha+  35  15 6697152   1.0g  89792 S  61.5   6.4   0:12.47 ray::MapBatches
+ 134674 sree-ha+  35  15 6705472   1.0g  91776 S  57.7   6.7   0:12.73 ray::MapBatches
+
+top - 08:19:54 up 13:04,  1 user,  load average: 3.48, 4.52, 4.35
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 18.9 us, 60.0 sy, 20.3 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2944.6 free,   9638.9 used,   3895.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6312.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6697152   1.1g  89792 S  75.5   6.9   0:13.24 ray::MapBatches
+ 134674 sree-ha+  35  15 6705472   1.1g  91776 S  72.5   7.1   0:13.47 ray::MapBatches
+ 134794 sree-ha+  35  15 6696980   1.1g  89788 S  72.5   7.1   0:12.90 ray::MapBatches
+ 134795 sree-ha+  35  15 6696972   1.2g  89720 S  71.6   7.5   0:13.69 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892280 254008 S  51.0   5.5  58:35.92 gnome-shell
+
+top - 08:19:55 up 13:04,  1 user,  load average: 3.48, 4.52, 4.35
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.1 us, 66.8 sy, 17.6 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1913.5 free,  10670.5 used,   3895.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5280.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6697152   1.1g  89792 S  86.5   7.3   0:14.14 ray::MapBatches
+ 134795 sree-ha+  35  15 6697036   1.3g  89720 S  74.0   8.2   0:14.46 ray::MapBatches
+ 134794 sree-ha+  35  15 6696980   1.1g  89788 S  72.1   7.3   0:13.65 ray::MapBatches
+ 134674 sree-ha+  35  15 6705472   1.2g  91776 S  70.2   7.6   0:14.20 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892336 254008 R  35.6   5.5  58:36.29 gnome-shell
+
+top - 08:19:56 up 13:04,  1 user,  load average: 3.48, 4.52, 4.35
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 34.1 us, 48.4 sy, 17.4 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1913.5 free,  10670.5 used,   3895.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5280.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1510 sree-ha+  20   0 5705616 892428 254008 R  76.7   5.5  58:37.08 gnome-shell
+ 134673 sree-ha+  35  15 6697152   1.2g  89792 S  55.3   8.0   0:14.71 ray::MapBatches
+ 134795 sree-ha+  35  15 6697036   1.4g  89720 S  55.3   8.7   0:15.03 ray::MapBatches
+ 134674 sree-ha+  35  15 6705472   1.3g  91776 S  52.4   8.3   0:14.74 ray::MapBatches
+ 134794 sree-ha+  35  15 6696980   1.2g  89788 S  52.4   7.7   0:14.19 ray::MapBatches
+
+top - 08:19:57 up 13:04,  1 user,  load average: 3.48, 4.52, 4.35
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 27.4 us, 54.5 sy, 17.1 ni,  0.5 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1913.5 free,  10670.5 used,   3895.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5280.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6705536   1.4g  91776 S  75.0   8.8   0:15.52 ray::MapBatches
+ 134794 sree-ha+  35  15 6696980   1.3g  89788 S  59.6   8.3   0:14.81 ray::MapBatches
+ 131005 sree-ha+  20   0 2678256 189456  99292 S  57.7   1.2   0:07.11 Isolated Web Co
+ 134673 sree-ha+  35  15 6697152   1.3g  89792 S  56.7   8.5   0:15.30 ray::MapBatches
+ 134795 sree-ha+  35  15 6697036   1.4g  89720 S  48.1   9.0   0:15.53 ray::MapBatches
+
+top - 08:19:58 up 13:04,  1 user,  load average: 3.60, 4.53, 4.35
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.9 us, 54.5 sy, 29.2 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    860.8 free,  11716.0 used,   3895.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4235.0 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6780476   1.5g  91840 R  83.5   9.4   0:16.38 ray::MapBatches
+ 134673 sree-ha+  35  15 6697152   1.4g  89792 S  79.6   9.3   0:16.12 ray::MapBatches
+ 134795 sree-ha+  35  15 6736948   1.5g  89784 R  77.7   9.6   0:16.33 ray::MapBatches
+ 134794 sree-ha+  35  15 6696980   1.4g  89788 S  61.2   8.9   0:15.44 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892224 254008 S  33.0   5.5  58:37.85 gnome-shell
+
+top - 08:19:59 up 13:04,  1 user,  load average: 3.60, 4.53, 4.35
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.3 us, 38.3 sy, 52.2 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    860.8 free,  11716.0 used,   3895.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4235.0 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6775568   1.0g  89784 R  88.3   6.7   0:17.24 ray::MapBatches
+ 134794 sree-ha+  35  15 6697044   1.6g  89788 S  87.4  10.1   0:16.34 ray::MapBatches
+ 134673 sree-ha+  35  15 6702348   1.6g  89856 R  83.5  10.0   0:16.98 ray::MapBatches
+ 134674 sree-ha+  35  15 6816924   1.0g  91840 R  79.6   6.6   0:17.20 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892224 254008 S  17.5   5.5  58:38.03 gnome-shell
+
+top - 08:20:00 up 13:04,  1 user,  load average: 3.60, 4.53, 4.35
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.6 us, 31.7 sy, 55.9 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    860.8 free,  11716.0 used,   3895.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4235.0 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6766424   1.7g  89852 R  82.7  10.9   0:17.20 ray::MapBatches
+ 134673 sree-ha+  35  15 6700064   1.0g  89856 R  81.7   6.4   0:17.83 ray::MapBatches
+ 134674 sree-ha+  35  15 6716756   1.0g  92224 S  75.0   6.4   0:17.98 ray::MapBatches
+ 134795 sree-ha+  35  15 6710728   1.0g  90168 S  69.2   6.6   0:17.96 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892224 254008 S  20.2   5.5  58:38.24 gnome-shell
+
+top - 08:20:01 up 13:04,  1 user,  load average: 3.60, 4.53, 4.35
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.3 us, 28.0 sy, 61.4 ni,  1.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2231.2 free,  10254.8 used,   3981.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5696.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6710244   1.1g  90172 S  77.7   7.1   0:18.00 ray::MapBatches
+ 134795 sree-ha+  35  15 6710728   1.1g  90168 S  77.7   6.7   0:18.76 ray::MapBatches
+ 134674 sree-ha+  35  15 6716756   1.0g  92224 S  76.7   6.4   0:18.77 ray::MapBatches
+ 134673 sree-ha+  35  15 6699172   1.0g  90176 S  70.9   6.6   0:18.56 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130192  89620 S  26.2   0.8   0:39.00 code
+
+top - 08:20:02 up 13:04,  1 user,  load average: 3.60, 4.53, 4.35
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.7 us, 27.2 sy, 68.4 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   2231.2 free,  10254.8 used,   3981.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5696.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6710244   1.1g  90172 S  89.2   7.1   0:18.91 ray::MapBatches
+ 134795 sree-ha+  35  15 6710728   1.0g  90168 S  89.2   6.6   0:19.67 ray::MapBatches
+ 134673 sree-ha+  35  15 6699172   1.0g  90176 S  85.3   6.7   0:19.43 ray::MapBatches
+ 134674 sree-ha+  35  15 6716756   1.0g  92224 S  65.7   6.4   0:19.44 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130208  89620 S  34.3   0.8   0:39.35 code
+
+top - 08:20:03 up 13:04,  1 user,  load average: 4.12, 4.62, 4.38
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.5 us, 26.8 sy, 59.5 ni,  2.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2231.2 free,  10254.8 used,   3981.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5696.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6710244   1.1g  90172 S  81.4   7.1   0:19.74 ray::MapBatches
+ 134673 sree-ha+  35  15 6699172   1.0g  90176 S  78.4   6.7   0:20.23 ray::MapBatches
+ 134674 sree-ha+  35  15 6716756   1.0g  92224 S  70.6   6.4   0:20.16 ray::MapBatches
+ 134795 sree-ha+  35  15 6709704   1.0g  91472 R  67.6   6.6   0:20.36 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130224  89620 S  28.4   0.8   0:39.64 code
+
+top - 08:20:04 up 13:04,  1 user,  load average: 4.12, 4.62, 4.38
+Tasks: 278 total,   6 running, 272 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.8 us, 36.2 sy, 50.7 ni,  4.9 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   2552.7 free,   9569.1 used,   4345.6 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6381.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6709704 725536  91664 R  90.3   4.4   0:21.29 ray::MapBatches
+ 134674 sree-ha+  35  15 6716756 776516  93720 S  73.8   4.8   0:20.92 ray::MapBatches
+ 134794 sree-ha+  35  15 6709220   1.1g  91476 R  71.8   7.1   0:20.48 ray::IDLE
+ 134673 sree-ha+  35  15 6698740   1.0g  91480 R  64.1   6.7   0:20.89 ray::IDLE
+ 112356 sree-ha+  20   0 1447.8g 130240  89620 S  20.4   0.8   0:39.85 code
+
+top - 08:20:06 up 13:04,  1 user,  load average: 4.12, 4.62, 4.38
+Tasks: 278 total,   6 running, 272 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.5 us, 48.2 sy, 38.1 ni,  1.7 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2552.7 free,   9569.1 used,   4345.6 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6381.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6699252 593628  91480 R  82.7   3.6   0:21.75 ray::MapBatches
+ 134674 sree-ha+  35  15 6716756 877184  93720 R  78.8   5.4   0:21.74 ray::MapBatches
+ 134794 sree-ha+  35  15 6865060 577112  91476 R  75.0   3.5   0:21.26 ray::MapBatches
+ 134795 sree-ha+  35  15 6783496   1.0g  91664 R  71.2   6.4   0:22.03 ray::MapBatches
+ 131005 sree-ha+  20   0 2664964 178832  99868 S  17.3   1.1   0:07.60 Isolated Web Co
+
+top - 08:20:07 up 13:04,  1 user,  load average: 4.12, 4.62, 4.38
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.7 us, 37.8 sy, 56.5 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   2301.8 free,   9730.2 used,   4435.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6220.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6783496   1.2g  91664 S  86.7   7.5   0:22.94 ray::MapBatches
+ 134673 sree-ha+  35  15 6699252 826400  91480 R  85.7   5.1   0:22.65 ray::MapBatches
+ 134674 sree-ha+  35  15 6716756   1.1g  93720 S  83.8   7.0   0:22.62 ray::MapBatches
+ 134794 sree-ha+  35  15 6865060 813784  91476 R  82.9   5.0   0:22.13 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 208712  86560 S   5.7   1.3   0:03.68 python
+
+top - 08:20:08 up 13:04,  1 user,  load average: 4.12, 4.62, 4.38
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.8 us, 33.8 sy, 58.9 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2301.8 free,   9730.2 used,   4435.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6220.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6716756 811124  93720 S  90.2   5.0   0:23.54 ray::MapBatches
+ 134794 sree-ha+  35  15 6865060   1.1g  91476 S  89.2   6.8   0:23.04 ray::MapBatches
+ 134673 sree-ha+  35  15 6699252   1.0g  91480 S  87.3   6.7   0:23.54 ray::MapBatches
+ 134795 sree-ha+  35  15 6783496   1.1g  91664 S  87.3   7.0   0:23.83 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 208712  86560 S   4.9   1.3   0:03.73 python
+
+top - 08:20:09 up 13:04,  1 user,  load average: 4.11, 4.61, 4.38
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.7 us, 34.0 sy, 59.3 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   2301.8 free,   9730.2 used,   4435.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6220.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6865060   1.1g  91476 S  88.5   6.9   0:23.96 ray::MapBatches
+ 134795 sree-ha+  35  15 6783496   1.2g  91664 S  87.5   7.7   0:24.74 ray::MapBatches
+ 134673 sree-ha+  35  15 6699252   1.0g  91480 S  85.6   6.6   0:24.43 ray::MapBatches
+ 134674 sree-ha+  35  15 6716756   1.2g  93720 S  85.6   7.7   0:24.43 ray::MapBatches
+ 130278 sree-ha+  20   0 3536628 599920 279548 S   4.8   3.7   1:07.20 firefox
+
+top - 08:20:10 up 13:04,  1 user,  load average: 4.11, 4.61, 4.38
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.5 us, 36.2 sy, 54.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1699.8 free,  10332.3 used,   4435.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5618.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6783496   1.2g  91664 S  87.5   7.6   0:25.65 ray::MapBatches
+ 134673 sree-ha+  35  15 6699252   1.2g  91480 S  85.6   7.5   0:25.32 ray::MapBatches
+ 134674 sree-ha+  35  15 6716756   1.3g  93720 S  83.7   8.5   0:25.30 ray::MapBatches
+ 134794 sree-ha+  35  15 6865060 751948  91476 S  76.0   4.6   0:24.75 ray::MapBatches
+ 131005 sree-ha+  20   0 2664964 178664  99868 S  15.4   1.1   0:07.79 Isolated Web Co
+
+top - 08:20:11 up 13:04,  1 user,  load average: 4.11, 4.61, 4.38
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.3 us, 41.6 sy, 45.9 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1699.8 free,  10332.3 used,   4435.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5618.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6699252   1.0g  91480 S  85.4   6.6   0:26.20 ray::MapBatches
+ 134674 sree-ha+  35  15 6739284   1.2g  93720 R  83.5   7.4   0:26.16 ray::MapBatches
+ 134795 sree-ha+  35  15 6815240   1.2g  91664 R  76.7   7.6   0:26.44 ray::MapBatches
+ 134794 sree-ha+  35  15 6865060   1.0g  91476 S  63.1   6.4   0:25.40 ray::MapBatches
+ 133780 sree-ha+  20   0  461576 123916  47416 S  18.4   0.8   0:04.00 python3
+
+top - 08:20:12 up 13:04,  1 user,  load average: 4.11, 4.61, 4.38
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.0 us, 33.3 sy, 59.4 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1699.8 free,  10332.3 used,   4435.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5618.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6773900   1.1g  91664 S  87.5   7.0   0:27.35 ray::MapBatches
+ 134673 sree-ha+  35  15 6699252 954088  91480 S  85.6   5.8   0:27.09 ray::MapBatches
+ 134794 sree-ha+  35  15 6855000 888620  91476 S  84.6   5.4   0:26.28 ray::MapBatches
+ 134674 sree-ha+  35  15 6709684   1.1g  93720 S  83.7   7.0   0:27.03 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 208872  86560 S   5.8   1.3   0:03.95 python
+
+top - 08:20:13 up 13:04,  1 user,  load average: 4.11, 4.61, 4.38
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.6 us, 51.3 sy, 42.1 ni,  0.5 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    788.0 free,  11244.5 used,   4435.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4706.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6709684   1.4g  93720 S  89.5   8.9   0:27.97 ray::MapBatches
+ 134794 sree-ha+  35  15 6855000   1.3g  91476 S  88.6   8.1   0:27.21 ray::MapBatches
+ 134795 sree-ha+  35  15 6773900   1.4g  91664 S  85.7   9.3   0:28.25 ray::MapBatches
+ 134673 sree-ha+  35  15 6699252   1.2g  91480 S  84.8   7.9   0:27.98 ray::MapBatches
+ 134321 sree-ha+  20   0 2223256 120584  48792 S   5.7   0.7   0:01.86 ray::DashboardA
+
+top - 08:20:14 up 13:04,  1 user,  load average: 4.18, 4.62, 4.39
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.2 us, 51.3 sy, 40.0 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    788.0 free,  11244.5 used,   4435.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4706.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6773900   1.6g  91632 S  92.2  10.3   0:29.20 ray::MapBatches
+ 134794 sree-ha+  35  15 6905240   1.4g  91444 R  90.3   8.8   0:28.14 ray::MapBatches
+ 134673 sree-ha+  35  15 6699252   1.4g  91448 S  83.5   8.8   0:28.84 ray::MapBatches
+ 134674 sree-ha+  35  15 6709684   1.5g  93688 S  78.6   9.7   0:28.78 ray::MapBatches
+ 131005 sree-ha+  20   0 2664964 179528  99868 S  11.7   1.1   0:07.95 Isolated Web Co
+
+top - 08:20:15 up 13:05,  1 user,  load average: 4.18, 4.62, 4.39
+Tasks: 278 total,   6 running, 272 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.9 us, 35.2 sy, 57.4 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    788.0 free,  11244.5 used,   4435.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4706.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6863620   1.1g  91632 R  88.3   7.1   0:30.11 ray::MapBatches
+ 134673 sree-ha+  35  15 6823736   1.0g  91448 R  84.5   6.5   0:29.71 ray::MapBatches
+ 134794 sree-ha+  35  15 6858072 964160  91444 S  84.5   5.9   0:29.01 ray::MapBatches
+ 134674 sree-ha+  35  15 6799364   1.1g  93688 R  82.5   7.0   0:29.63 ray::MapBatches
+ 131005 sree-ha+  20   0 2662916 174736  99868 S   8.7   1.1   0:08.04 Isolated Web Co
+
+top - 08:20:16 up 13:05,  1 user,  load average: 4.18, 4.62, 4.39
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.7 us, 26.3 sy, 66.3 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2031.8 free,  10081.6 used,   4353.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5869.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6711520 977160  91448 S  90.2   6.0   0:30.63 ray::MapBatches
+ 134674 sree-ha+  35  15 6712888   1.0g  93688 S  86.3   6.3   0:30.51 ray::MapBatches
+ 134795 sree-ha+  35  15 6789288   1.1g  91632 S  80.4   6.8   0:30.93 ray::MapBatches
+ 134794 sree-ha+  35  15 6858072 986744  91444 S  75.5   6.0   0:29.78 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130260  89620 S  20.6   0.8   0:40.10 code
+
+top - 08:20:17 up 13:05,  1 user,  load average: 4.18, 4.62, 4.39
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.2 us, 25.2 sy, 70.4 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   2031.8 free,  10081.6 used,   4353.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5869.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6712888 999.8m  93688 S  88.3   6.3   0:31.42 ray::MapBatches
+ 134794 sree-ha+  35  15 6858072 988108  91444 S  84.5   6.0   0:30.65 ray::MapBatches
+ 134795 sree-ha+  35  15 6789288   1.1g  91632 S  83.5   6.8   0:31.79 ray::MapBatches
+ 134673 sree-ha+  35  15 6711520 960644  91448 S  81.6   5.9   0:31.47 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130276  89620 S  25.2   0.8   0:40.36 code
+
+top - 08:20:18 up 13:05,  1 user,  load average: 4.18, 4.62, 4.39
+Tasks: 279 total,   1 running, 278 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.4 us, 30.2 sy, 59.0 ni,  3.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2031.8 free,  10081.6 used,   4353.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5869.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6789288   1.1g  91632 S  80.6   6.7   0:32.62 ray::MapBatches
+ 134673 sree-ha+  35  15 6709472 957164  91448 S  74.8   5.9   0:32.24 ray::IDLE
+ 134674 sree-ha+  35  15 6712888   1.0g  93688 S  71.8   6.3   0:32.16 ray::MapBatches
+ 134794 sree-ha+  35  15 6856024 785880  91444 S  65.0   4.8   0:31.32 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130288  89620 S  30.1   0.8   0:40.67 code
+
+top - 08:20:19 up 13:05,  1 user,  load average: 4.16, 4.61, 4.38
+Tasks: 279 total,   6 running, 273 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.3 us, 40.9 sy, 50.1 ni,  3.4 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2470.9 free,   9227.1 used,   4769.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6723.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6856024 850744  91444 R  94.1   5.2   0:32.28 ray::MapBatches
+ 134673 sree-ha+  35  15 6709472 699420  91448 R  83.3   4.3   0:33.09 ray::MapBatches
+ 134795 sree-ha+  35  15 6789288   1.1g  91632 R  81.4   6.8   0:33.45 ray::MapBatches
+ 134674 sree-ha+  35  15 6857420 697732  93688 S  72.5   4.3   0:32.90 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130300  89620 S  16.7   0.8   0:40.84 code
+
+top - 08:20:20 up 13:05,  1 user,  load average: 4.16, 4.61, 4.38
+Tasks: 279 total,   4 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us, 43.9 sy, 48.0 ni,  2.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2470.9 free,   9227.1 used,   4769.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6723.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6857420 591524  93688 R  86.5   3.6   0:33.80 ray::MapBatches
+ 134795 sree-ha+  35  15 6860008 939484  91632 S  85.6   5.8   0:34.34 ray::MapBatches
+ 134794 sree-ha+  35  15 6856024   1.1g  91444 S  84.6   7.1   0:33.16 ray::MapBatches
+ 134673 sree-ha+  35  15 6709472 959108  91448 R  80.8   5.9   0:33.93 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 208948  86528 R   6.7   1.3   0:04.32 python
+
+top - 08:20:21 up 13:05,  1 user,  load average: 4.16, 4.61, 4.38
+Tasks: 279 total,   3 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.4 us, 40.8 sy, 47.6 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2470.9 free,   9227.1 used,   4769.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6723.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6860008 793136  91632 R  84.5   4.9   0:35.21 ray::MapBatches
+ 134673 sree-ha+  35  15 6709472   1.1g  91448 S  79.6   7.3   0:34.75 ray::MapBatches
+ 134794 sree-ha+  35  15 6856024 976856  91444 S  77.7   6.0   0:33.96 ray::MapBatches
+ 134674 sree-ha+  35  15 6857420 899036  93688 R  73.8   5.5   0:34.56 ray::MapBatches
+ 133780 sree-ha+  20   0  461576 123980  47384 S  11.7   0.8   0:04.29 python3
+
+top - 08:20:22 up 13:05,  1 user,  load average: 4.16, 4.61, 4.38
+Tasks: 279 total,   3 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.7 us, 43.9 sy, 42.1 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1271.4 free,  10385.1 used,   4810.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5565.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6709472   1.3g  91448 S  79.0   8.3   0:35.58 ray::MapBatches
+ 134794 sree-ha+  35  15 6856024   1.2g  91444 S  78.1   7.5   0:34.78 ray::MapBatches
+ 134674 sree-ha+  35  15 6857420   1.0g  93688 R  74.3   6.7   0:35.34 ray::MapBatches
+ 134795 sree-ha+  35  15 6860008 957728  91632 R  74.3   5.9   0:35.99 ray::MapBatches
+ 131005 sree-ha+  20   0 2664964 178700  99932 S  16.2   1.1   0:08.41 Isolated Web Co
+
+top - 08:20:23 up 13:05,  1 user,  load average: 4.16, 4.61, 4.38
+Tasks: 279 total,   1 running, 278 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.9 us, 31.3 sy, 63.1 ni,  0.2 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1271.4 free,  10385.1 used,   4810.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5565.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6709472   1.1g  91448 S  88.7   7.0   0:36.52 ray::MapBatches
+ 134794 sree-ha+  35  15 6856024   1.3g  91444 S  87.7   8.2   0:35.71 ray::MapBatches
+ 134795 sree-ha+  35  15 6860008 709892  91632 S  84.9   4.3   0:36.89 ray::MapBatches
+ 134674 sree-ha+  35  15 6857420   1.3g  93688 S  81.1   8.0   0:36.20 ray::MapBatches
+ 127788 root      20   0       0      0      0 I  11.3   0.0   0:15.86 kworker/u16:1-ext4-rsv-conversion
+
+top - 08:20:24 up 13:05,  1 user,  load average: 4.55, 4.68, 4.41
+Tasks: 279 total,   2 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.4 us, 37.2 sy, 55.2 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1271.4 free,  10385.1 used,   4810.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5565.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6860008   1.2g  91632 S  86.8   7.6   0:37.81 ray::MapBatches
+ 134794 sree-ha+  35  15 6856024   1.1g  91444 S  84.9   6.8   0:36.61 ray::MapBatches
+ 134674 sree-ha+  35  15 6865676   1.1g  93688 S  84.0   6.9   0:37.09 ray::MapBatches
+ 134673 sree-ha+  35  15 6783264 728048  91448 S  81.1   4.5   0:37.38 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 209224  86528 R   4.7   1.3   0:04.63 python
+
+top - 08:20:25 up 13:05,  1 user,  load average: 4.55, 4.68, 4.41
+Tasks: 279 total,   2 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.1 us, 31.0 sy, 60.9 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1740.9 free,   9915.6 used,   4810.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6035.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6857048 986076  91444 S  92.3   6.0   0:37.57 ray::MapBatches
+ 134795 sree-ha+  35  15 6868264   1.2g  91632 S  86.5   7.7   0:38.71 ray::MapBatches
+ 134673 sree-ha+  35  15 6783264   1.0g  91448 S  84.6   6.7   0:38.26 ray::MapBatches
+ 134674 sree-ha+  35  15 6865676 745976  93688 S  81.7   4.6   0:37.94 ray::MapBatches
+ 134085 sree-ha+  20   0 2227448 125524  48760 S   8.7   0.8   0:02.85 ray::DashboardA
+
+top - 08:20:26 up 13:05,  1 user,  load average: 4.55, 4.68, 4.41
+Tasks: 279 total,   1 running, 278 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.6 us, 37.4 sy, 51.4 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1740.9 free,   9915.6 used,   4810.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6035.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6865676   1.1g  93688 S  84.9   6.8   0:38.84 ray::MapBatches
+ 134673 sree-ha+  35  15 6776116 952832  91448 S  81.1   5.8   0:39.12 ray::MapBatches
+ 134794 sree-ha+  35  15 6857048   1.3g  91444 S  80.2   8.3   0:38.42 ray::MapBatches
+ 134795 sree-ha+  35  15 6868264 940392  91632 S  67.0   5.8   0:39.42 ray::MapBatches
+ 133780 sree-ha+  20   0  461576 123992  47384 S  13.2   0.8   0:04.53 python3
+
+top - 08:20:27 up 13:05,  1 user,  load average: 4.55, 4.68, 4.41
+Tasks: 279 total,   3 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.6 us, 34.7 sy, 59.7 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1740.9 free,   9915.6 used,   4810.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6035.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6865676 980620  93688 S  91.3   6.0   0:39.78 ray::MapBatches
+ 134794 sree-ha+  35  15 6950856   1.5g  91444 R  89.3   9.6   0:39.34 ray::MapBatches
+ 134673 sree-ha+  35  15 6776116   1.2g  91448 S  87.4   7.7   0:40.02 ray::MapBatches
+ 134795 sree-ha+  35  15 6936980   1.2g  91632 R  86.4   7.7   0:40.31 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 209228  86528 S   5.8   1.3   0:04.79 python
+
+top - 08:20:28 up 13:05,  1 user,  load average: 4.51, 4.67, 4.41
+Tasks: 279 total,   1 running, 278 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.5 us, 36.5 sy, 56.8 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    481.9 free,  11164.1 used,   4821.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4786.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6858148   1.3g  91632 S  92.2   8.1   0:41.26 ray::MapBatches
+ 134673 sree-ha+  35  15 6776116   1.6g  91448 S  89.3  10.2   0:40.94 ray::MapBatches
+ 134674 sree-ha+  35  15 6865676   1.2g  93688 S  89.3   7.9   0:40.70 ray::MapBatches
+ 134794 sree-ha+  35  15 6860120   1.0g  91444 S  72.8   6.4   0:40.09 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130308  89620 S  14.6   0.8   0:41.03 code
+
+top - 08:20:29 up 13:05,  1 user,  load average: 4.51, 4.67, 4.41
+Tasks: 279 total,   1 running, 278 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.6 us, 62.6 sy, 30.3 ni,  0.0 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    481.9 free,  11164.1 used,   4821.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4786.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6776180   1.7g  91448 S  91.4  10.8   0:41.90 ray::MapBatches
+ 134674 sree-ha+  35  15 6865676   1.4g  93688 S  83.8   8.7   0:41.58 ray::MapBatches
+ 134795 sree-ha+  35  15 6858148   1.4g  91632 S  81.9   9.1   0:42.12 ray::MapBatches
+ 134794 sree-ha+  35  15 6860120   1.0g  91444 S  67.6   6.4   0:40.80 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130300  89604 S  20.0   0.8   0:41.24 code
+
+top - 08:20:30 up 13:05,  1 user,  load average: 4.51, 4.67, 4.41
+Tasks: 279 total,   9 running, 270 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.5 us, 55.6 sy, 31.4 ni,  0.2 id,  0.2 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    481.9 free,  11164.1 used,   4821.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4786.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6865676   1.5g  93688 S  79.2   9.9   0:42.42 ray::MapBatches
+ 134795 sree-ha+  35  15 6858148   1.6g  91632 R  76.4  10.2   0:42.93 ray::MapBatches
+ 134673 sree-ha+  35  15 6784104   1.1g  91448 R  67.0   6.9   0:42.61 ray::MapBatches
+ 134794 sree-ha+  35  15 6860120 998.1m  91444 S  55.7   6.3   0:41.39 ray::MapBatches
+     48 root      20   0       0      0      0 S  19.8   0.0   1:12.27 kcompactd0
+
+top - 08:20:31 up 13:05,  1 user,  load average: 4.51, 4.67, 4.41
+Tasks: 279 total,   7 running, 272 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.0 us, 33.7 sy, 57.4 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1465.5 free,  10390.4 used,   4607.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5560.5 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6900944   1.1g  91632 R  84.6   6.9   0:43.81 ray::MapBatches
+ 134673 sree-ha+  35  15 6779252   1.1g  91448 S  81.7   7.0   0:43.46 ray::MapBatches
+ 134674 sree-ha+  35  15 6930860   1.1g  93688 R  81.7   7.4   0:43.27 ray::MapBatches
+ 134794 sree-ha+  35  15 6860120 994.4m  91444 S  72.1   6.2   0:42.14 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130316  89604 S  17.3   0.8   0:41.53 code
+
+top - 08:20:33 up 13:05,  1 user,  load average: 4.51, 4.67, 4.41
+Tasks: 279 total,   2 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.1 us, 26.9 sy, 67.7 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1465.5 free,  10390.4 used,   4607.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5560.5 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6861220   1.1g  91632 S  88.5   6.9   0:44.73 ray::MapBatches
+ 134673 sree-ha+  35  15 6779252   1.1g  91448 S  87.5   7.1   0:44.37 ray::MapBatches
+ 134674 sree-ha+  35  15 6868748   1.1g  93688 S  81.7   7.1   0:44.12 ray::MapBatches
+ 134794 sree-ha+  35  15 6858584 985.0m  91444 S  73.1   6.2   0:42.90 ray::IDLE
+ 112356 sree-ha+  20   0 1447.8g 130336  89604 S  25.0   0.8   0:41.79 code
+
+top - 08:20:34 up 13:05,  1 user,  load average: 4.47, 4.66, 4.40
+Tasks: 279 total,   2 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.3 us, 33.3 sy, 54.2 ni,  1.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1691.2 free,   9957.3 used,   4814.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5993.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6779252   1.1g  91448 S  81.6   7.1   0:45.21 ray::MapBatches
+ 134674 sree-ha+  35  15 6868748   1.1g  93688 S  78.6   7.0   0:44.93 ray::MapBatches
+ 134794 sree-ha+  35  15 6858072 648224  91448 R  71.8   4.0   0:43.64 ray::MapBatches
+ 134795 sree-ha+  35  15 6861220   1.1g  91632 S  65.0   6.8   0:45.40 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130348  89604 S  31.1   0.8   0:42.11 code
+
+top - 08:20:35 up 13:05,  1 user,  load average: 4.47, 4.66, 4.40
+Tasks: 279 total,   2 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.5 us, 32.8 sy, 56.4 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1691.2 free,   9957.3 used,   4814.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5993.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6779252   1.1g  91448 S  81.4   7.1   0:46.04 ray::MapBatches
+ 134674 sree-ha+  35  15 6868748   1.1g  93688 S  79.4   7.0   0:45.74 ray::MapBatches
+ 134794 sree-ha+  35  15 6858072 969644  91448 R  74.5   5.9   0:44.40 ray::MapBatches
+ 134795 sree-ha+  35  15 6861220   1.1g  91632 S  69.6   6.8   0:46.11 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130360  89604 S  24.5   0.8   0:42.36 code
+
+top - 08:20:36 up 13:05,  1 user,  load average: 4.47, 4.66, 4.40
+Tasks: 279 total,   5 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.4 us, 36.8 sy, 53.9 ni,  1.7 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1691.2 free,   9957.3 used,   4814.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5993.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6858072 911144  91448 S  83.5   5.6   0:45.26 ray::MapBatches
+ 134795 sree-ha+  35  15 6861220   1.1g  91632 S  78.6   6.8   0:46.92 ray::MapBatches
+ 134674 sree-ha+  35  15 6868748   1.1g  93688 S  71.8   7.0   0:46.48 ray::MapBatches
+ 134673 sree-ha+  35  15 6777312   1.1g  91452 R  57.3   7.1   0:46.63 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130372  89604 S  21.4   0.8   0:42.58 code
+
+top - 08:20:37 up 13:05,  1 user,  load average: 4.47, 4.66, 4.40
+Tasks: 279 total,   7 running, 272 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.1 us, 45.5 sy, 39.1 ni,  4.9 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   2276.6 free,   9092.8 used,   5093.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6858.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6858072 980336  91448 S  83.5   6.0   0:46.12 ray::MapBatches
+ 134673 sree-ha+  35  15 6851104 638736  91452 R  80.6   3.9   0:47.46 ray::MapBatches
+ 134795 sree-ha+  35  15 6858148 781928  91636 S  72.8   4.8   0:47.67 ray::MapBatches
+ 134674 sree-ha+  35  15 6866728 781232  93692 S  59.2   4.8   0:47.09 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130384  89604 S   8.7   0.8   0:42.67 code
+
+top - 08:20:38 up 13:05,  1 user,  load average: 4.47, 4.66, 4.40
+Tasks: 279 total,   3 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.3 us, 46.2 sy, 47.8 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   2276.6 free,   9092.8 used,   5093.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6858.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6858148 786644  91636 R  93.2   4.8   0:48.63 ray::MapBatches
+ 134673 sree-ha+  35  15 6851104   1.0g  91452 S  89.3   6.5   0:48.38 ray::MapBatches
+ 134674 sree-ha+  35  15 6866728 671340  93692 R  88.3   4.1   0:48.00 ray::MapBatches
+ 134794 sree-ha+  35  15 6858072   1.2g  91448 S  85.4   7.7   0:47.00 ray::MapBatches
+ 134321 sree-ha+  20   0 2223256 120688  48760 S   4.9   0.7   0:02.30 ray::DashboardA
+
+top - 08:20:39 up 13:05,  1 user,  load average: 4.43, 4.65, 4.40
+Tasks: 279 total,   3 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.0 us, 38.8 sy, 51.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2276.6 free,   9092.8 used,   5093.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6858.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6899560   1.2g  91448 R  86.5   7.4   0:47.90 ray::MapBatches
+ 134674 sree-ha+  35  15 6866728   1.1g  93692 R  85.6   7.3   0:48.89 ray::MapBatches
+ 134673 sree-ha+  35  15 6851104 952992  91452 S  83.7   5.8   0:49.25 ray::MapBatches
+ 134795 sree-ha+  35  15 6858148 650712  91636 S  79.8   4.0   0:49.46 ray::MapBatches
+ 131005 sree-ha+  20   0 2664944 179548  99932 S  14.4   1.1   0:09.05 Isolated Web Co
+
+top - 08:20:40 up 13:05,  1 user,  load average: 4.43, 4.65, 4.40
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.7 us, 33.5 sy, 58.8 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    907.3 free,  10454.2 used,   5101.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5496.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6859096   1.0g  91448 S  88.6   6.5   0:48.83 ray::MapBatches
+ 134795 sree-ha+  35  15 6858148   1.1g  91636 S  88.6   6.8   0:50.39 ray::MapBatches
+ 134674 sree-ha+  35  15 6866728   1.1g  93692 S  85.7   6.9   0:49.79 ray::MapBatches
+ 134673 sree-ha+  35  15 6851104   1.3g  91452 R  79.0   8.2   0:50.08 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 209648  86528 S   4.8   1.3   0:05.47 python
+
+top - 08:20:41 up 13:05,  1 user,  load average: 4.43, 4.65, 4.40
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.9 us, 38.0 sy, 53.8 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    907.3 free,  10454.2 used,   5101.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5496.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6858148   1.2g  91636 S  86.5   7.4   0:51.29 ray::MapBatches
+ 134674 sree-ha+  35  15 6866728   1.1g  93692 R  84.6   7.2   0:50.67 ray::MapBatches
+ 134673 sree-ha+  35  15 6851104 837548  91452 S  80.8   5.1   0:50.92 ray::MapBatches
+ 134794 sree-ha+  35  15 6859096   1.4g  91448 S  79.8   9.2   0:49.66 ray::MapBatches
+ 133780 sree-ha+  20   0  461576 124180  47384 S  14.4   0.8   0:05.10 python3
+
+top - 08:20:42 up 13:05,  1 user,  load average: 4.43, 4.65, 4.40
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.3 us, 37.6 sy, 51.7 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    907.3 free,  10454.2 used,   5101.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5496.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6851104   1.1g  91452 S  81.9   6.9   0:51.78 ray::MapBatches
+ 134794 sree-ha+  35  15 6939716   1.6g  91448 R  80.0  10.0   0:50.50 ray::MapBatches
+ 134795 sree-ha+  35  15 6858148 842772  91636 S  75.2   5.2   0:52.08 ray::MapBatches
+ 134674 sree-ha+  35  15 6866728 878940  93692 S  73.3   5.4   0:51.44 ray::MapBatches
+ 127788 root      20   0       0      0      0 I   9.5   0.0   0:16.05 kworker/u16:1-events_unbound
+
+top - 08:20:43 up 13:05,  1 user,  load average: 4.43, 4.65, 4.40
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.7 us, 36.3 sy, 50.9 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    988.2 free,  10373.3 used,   5101.6 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5577.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6866728   1.2g  93692 R  81.0   7.4   0:52.29 ray::MapBatches
+ 134795 sree-ha+  35  15 6858148   1.1g  91636 S  81.0   7.3   0:52.93 ray::MapBatches
+ 134794 sree-ha+  35  15 6972792   1.1g  91448 R  76.2   7.0   0:51.30 ray::MapBatches
+ 134673 sree-ha+  35  15 6852128 971220  91452 S  73.3   5.9   0:52.55 ray::MapBatches
+ 131005 sree-ha+  20   0 2664944 179320  99932 S  15.2   1.1   0:09.25 Isolated Web Co
+
+top - 08:20:44 up 13:05,  1 user,  load average: 4.71, 4.70, 4.42
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 35.6 us, 22.9 sy, 41.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    988.2 free,  10373.3 used,   5101.6 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5577.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 112300 sree-ha+  20   0 1449.7g 444668 173288 S 117.5   2.7   3:48.42 code
+ 134794 sree-ha+  35  15 6862168   1.0g  91448 S  60.2   6.5   0:51.92 ray::MapBatches
+ 134674 sree-ha+  35  15 6867748 981.2m  93692 S  57.3   6.2   0:52.88 ray::MapBatches
+ 134795 sree-ha+  35  15 6859168 978564  91636 S  56.3   6.0   0:53.51 ray::MapBatches
+ 134673 sree-ha+  35  15 6860384   1.1g  91452 S  50.5   7.0   0:53.07 ray::MapBatches
+
+top - 08:20:45 up 13:05,  1 user,  load average: 4.71, 4.70, 4.42
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.3 us, 38.1 sy, 49.6 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    988.2 free,  10373.3 used,   5101.6 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5577.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6861828   1.5g  91452 R  83.5   9.3   0:53.93 ray::MapBatches
+ 134795 sree-ha+  35  15 6859168   1.2g  91636 S  80.6   7.8   0:54.34 ray::MapBatches
+ 134674 sree-ha+  35  15 6867748   1.2g  93692 S  72.8   7.7   0:53.63 ray::MapBatches
+ 134794 sree-ha+  35  15 6862168   1.0g  91448 S  72.8   6.6   0:52.67 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130404  89604 S  13.6   0.8   0:42.92 code
+
+top - 08:20:46 up 13:05,  1 user,  load average: 4.71, 4.70, 4.42
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.8 us, 63.5 sy, 27.8 ni,  0.2 id,  0.2 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,    284.1 free,  11311.2 used,   4868.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4639.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6867748   1.4g  93692 S  79.8   9.0   0:54.46 ray::MapBatches
+ 134673 sree-ha+  35  15 6955036   1.5g  91452 R  76.0   9.8   0:54.72 ray::MapBatches
+ 134794 sree-ha+  35  15 6862168   1.0g  91448 S  73.1   6.4   0:53.43 ray::MapBatches
+ 134795 sree-ha+  35  15 6859168   1.4g  91636 S  70.2   9.2   0:55.07 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130412  89604 S  15.4   0.8   0:43.08 code
+
+top - 08:20:47 up 13:05,  1 user,  load average: 4.71, 4.70, 4.42
+Tasks: 278 total,   6 running, 272 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.4 us, 35.0 sy, 53.3 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    284.1 free,  11311.2 used,   4868.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4639.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6931704   1.6g  93692 R  82.2  10.4   0:55.34 ray::MapBatches
+ 134795 sree-ha+  35  15 6931320   1.6g  91636 R  82.2  10.5   0:55.95 ray::MapBatches
+ 134673 sree-ha+  35  15 6862432   1.0g  91452 S  67.3   6.5   0:55.44 ray::MapBatches
+ 134794 sree-ha+  35  15 6862168   1.0g  91448 S  56.1   6.4   0:54.03 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130420  89604 S  18.7   0.8   0:43.28 code
+
+top - 08:20:48 up 13:05,  1 user,  load average: 4.71, 4.70, 4.42
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.9 us, 28.4 sy, 66.2 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    284.1 free,  11311.2 used,   4868.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4639.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6888132   1.1g  93692 S  91.2   6.8   0:56.27 ray::MapBatches
+ 134795 sree-ha+  35  15 6862240   1.0g  91636 S  90.2   6.6   0:56.87 ray::MapBatches
+ 134673 sree-ha+  35  15 6862432   1.0g  91452 S  83.3   6.5   0:56.29 ray::MapBatches
+ 134794 sree-ha+  35  15 6862168 999.9m  91448 S  73.5   6.3   0:54.78 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130432  89604 S  21.6   0.8   0:43.50 code
+
+top - 08:20:49 up 13:05,  1 user,  load average: 4.82, 4.73, 4.43
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.9 us, 29.4 sy, 63.5 ni,  2.2 id,  0.5 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   1474.3 free,  10033.5 used,   4955.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5917.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6888132   1.1g  93692 S  85.4   6.8   0:57.15 ray::MapBatches
+ 134673 sree-ha+  35  15 6862432   1.0g  91452 S  84.5   6.5   0:57.16 ray::MapBatches
+ 134794 sree-ha+  35  15 6860120 951204  91448 S  79.6   5.8   0:55.60 ray::MapBatches
+ 134795 sree-ha+  35  15 6862240   1.0g  91636 S  75.7   6.6   0:57.65 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130448  89604 S  22.3   0.8   0:43.73 code
+
+top - 08:20:50 up 13:05,  1 user,  load average: 4.82, 4.73, 4.43
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.4 us, 36.2 sy, 56.8 ni,  2.4 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1474.3 free,  10033.5 used,   4955.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5917.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6888132   1.1g  93692 S  91.2   6.8   0:58.08 ray::MapBatches
+ 134794 sree-ha+  35  15 6860120   1.0g  91448 R  91.2   6.4   0:56.53 ray::MapBatches
+ 134795 sree-ha+  35  15 6862240   1.0g  91636 S  77.5   6.5   0:58.44 ray::MapBatches
+ 134673 sree-ha+  35  15 6861408   1.0g  91452 S  74.5   6.5   0:57.92 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130460  89604 S  22.5   0.8   0:43.96 code
+
+top - 08:20:51 up 13:05,  1 user,  load average: 4.82, 4.73, 4.43
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.3 us, 34.4 sy, 57.1 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1474.3 free,  10033.5 used,   4955.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5917.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6861408 743032  91452 R  87.4   4.5   0:58.82 ray::MapBatches
+ 134794 sree-ha+  35  15 6860120   1.2g  91448 S  83.5   7.5   0:57.39 ray::MapBatches
+ 134674 sree-ha+  35  15 6888132   1.0g  93692 S  71.8   6.7   0:58.82 ray::MapBatches
+ 134795 sree-ha+  35  15 6862240   1.0g  91636 S  71.8   6.5   0:59.18 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130472  89604 S  23.3   0.8   0:44.20 code
+
+top - 08:20:52 up 13:05,  1 user,  load average: 4.82, 4.73, 4.43
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.1 us, 43.5 sy, 42.8 ni,  2.4 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1293.6 free,  10073.6 used,   5096.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5877.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6861408   1.1g  91452 R  85.4   7.1   0:59.70 ray::MapBatches
+ 134794 sree-ha+  35  15 6860120   1.2g  91448 S  80.6   7.6   0:58.22 ray::MapBatches
+ 134674 sree-ha+  35  15 6884036 856592  93692 S  79.6   5.2   0:59.64 ray::MapBatches
+ 134795 sree-ha+  35  15 6859680   1.0g  91636 S  58.3   6.5   0:59.78 ray::IDLE
+ 131217 sree-ha+  20   0 2659192 170312 111460 S  19.4   1.0   0:07.43 Privileged Cont
+
+top - 08:20:53 up 13:05,  1 user,  load average: 4.82, 4.73, 4.43
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.3 us, 49.2 sy, 42.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1293.6 free,  10073.6 used,   5096.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5877.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6859168 640112  91636 R 101.9   3.9   1:00.86 ray::MapBatches
+ 134794 sree-ha+  35  15 6860120   1.1g  91448 S  86.8   7.3   0:59.14 ray::MapBatches
+ 134674 sree-ha+  35  15 6884036 686416  93692 R  79.2   4.2   1:00.48 ray::MapBatches
+ 134673 sree-ha+  35  15 6861408 785096  91452 S  67.0   4.8   1:00.41 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 210176  86528 S   9.4   1.3   0:06.26 python
+
+top - 08:20:54 up 13:05,  1 user,  load average: 5.07, 4.78, 4.45
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.8 us, 39.2 sy, 53.8 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1293.6 free,  10073.6 used,   5096.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5877.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6861408 984.8m  91452 S  85.8   6.2   1:01.32 ray::MapBatches
+ 134674 sree-ha+  35  15 6884036   1.1g  93692 S  85.8   6.8   1:01.39 ray::MapBatches
+ 134794 sree-ha+  35  15 6860120 978.4m  91448 S  81.1   6.1   1:00.00 ray::MapBatches
+ 134795 sree-ha+  35  15 6859168 990688  91636 R  81.1   6.1   1:01.72 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 210208  86528 S   9.4   1.3   0:06.36 python
+
+top - 08:20:55 up 13:05,  1 user,  load average: 5.07, 4.78, 4.45
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.3 us, 34.6 sy, 51.9 ni,  0.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1135.0 free,  10231.3 used,   5096.6 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5719.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6859168   1.2g  91636 S  86.5   7.6   1:02.62 ray::MapBatches
+ 134673 sree-ha+  35  15 6861408   1.1g  91452 S  76.9   7.1   1:02.12 ray::MapBatches
+ 134794 sree-ha+  35  15 6898536   1.2g  91448 R  76.0   7.6   1:00.79 ray::MapBatches
+ 134674 sree-ha+  35  15 6884036 853608  93692 S  73.1   5.2   1:02.15 ray::MapBatches
+ 131005 sree-ha+  20   0 2664944 182588 100124 S  11.5   1.1   0:09.64 Isolated Web Co
+
+top - 08:20:56 up 13:05,  1 user,  load average: 5.07, 4.78, 4.45
+Tasks: 278 total,   7 running, 271 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.6 us, 36.4 sy, 46.2 ni,  0.3 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   1135.0 free,  10231.3 used,   5096.6 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5719.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6861408   1.2g  91452 R  69.9   7.6   1:02.84 ray::MapBatches
+ 134674 sree-ha+  35  15 6884036   1.0g  93692 S  63.1   6.5   1:02.80 ray::MapBatches
+ 134795 sree-ha+  35  15 6859168 790164  91636 S  63.1   4.8   1:03.27 ray::MapBatches
+ 134794 sree-ha+  35  15 6937072   1.0g  91448 R  57.3   6.4   1:01.38 ray::MapBatches
+ 133780 sree-ha+  20   0  461576 124204  47384 R  26.2   0.8   0:05.81 python3
+
+top - 08:20:57 up 13:05,  1 user,  load average: 5.07, 4.78, 4.45
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.7 us, 37.3 sy, 49.8 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1135.0 free,  10231.3 used,   5096.6 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5719.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6861408 893408  91452 S  81.3   5.5   1:03.71 ray::MapBatches
+ 134674 sree-ha+  35  15 6884036   1.2g  93692 S  79.4   7.8   1:03.65 ray::MapBatches
+ 134795 sree-ha+  35  15 6859168   1.1g  91636 S  74.8   6.9   1:04.07 ray::MapBatches
+ 134794 sree-ha+  35  15 6861144   1.1g  91448 S  68.2   7.3   1:02.11 ray::MapBatches
+ 133780 sree-ha+  20   0  461576 124208  47384 S  12.1   0.8   0:05.94 python3
+
+top - 08:20:59 up 13:05,  1 user,  load average: 4.99, 4.77, 4.45
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us, 38.0 sy, 56.7 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    897.5 free,  10468.1 used,   5096.6 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5482.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6937332   1.2g  91452 R  89.7   7.8   1:04.67 ray::MapBatches
+ 134674 sree-ha+  35  15 6884036 958348  93692 S  87.9   5.9   1:04.59 ray::MapBatches
+ 134795 sree-ha+  35  15 6859168 992.9m  91636 S  86.9   6.2   1:05.00 ray::MapBatches
+ 134794 sree-ha+  35  15 6861144   1.4g  91448 S  82.2   9.3   1:02.99 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 210208  86528 S   3.7   1.3   0:06.64 python
+
+top - 08:21:00 up 13:05,  1 user,  load average: 4.99, 4.77, 4.45
+Tasks: 278 total,   7 running, 271 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.8 us, 40.7 sy, 44.1 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    897.5 free,  10468.1 used,   5096.6 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5482.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6948732   1.2g  93692 R  88.6   7.7   1:05.52 ray::MapBatches
+ 134794 sree-ha+  35  15 6861144   1.7g  91448 S  81.0  10.8   1:03.84 ray::MapBatches
+ 134795 sree-ha+  35  15 6859168   1.0g  91636 S  67.6   6.7   1:05.71 ray::MapBatches
+ 134673 sree-ha+  35  15 6862432   1.1g  91452 S  62.9   7.1   1:05.33 ray::MapBatches
+     48 root      20   0       0      0      0 R  29.5   0.0   1:12.60 kcompactd0
+
+top - 08:21:01 up 13:05,  1 user,  load average: 4.99, 4.77, 4.45
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.8 us, 42.6 sy, 44.3 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    897.5 free,  10468.1 used,   5096.6 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5482.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6944308   1.2g  91636 R  65.2   7.5   1:06.44 ray::MapBatches
+ 134673 sree-ha+  35  15 6862432   1.3g  91452 S  64.3   8.1   1:06.05 ray::MapBatches
+ 134794 sree-ha+  35  15 6873332   1.6g  91448 R  64.3  10.5   1:04.56 ray::MapBatches
+ 134674 sree-ha+  35  15 6868772   1.0g  93692 S  55.4   6.6   1:06.14 ray::MapBatches
+     48 root      20   0       0      0      0 S  42.9   0.0   1:13.08 kcompactd0
+
+top - 08:21:02 up 13:05,  1 user,  load average: 4.99, 4.77, 4.45
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.4 us, 45.9 sy, 46.4 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    200.2 free,  11172.2 used,   5090.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4778.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6902624   1.6g  91452 R  88.5  10.5   1:06.97 ray::MapBatches
+ 134674 sree-ha+  35  15 6868772   1.3g  93692 S  87.5   8.6   1:07.05 ray::MapBatches
+ 134795 sree-ha+  35  15 6860192   1.1g  91636 S  81.7   7.0   1:07.29 ray::MapBatches
+ 134794 sree-ha+  35  15 6864216   1.1g  91448 R  76.9   7.2   1:05.36 ray::MapBatches
+ 134085 sree-ha+  20   0 2227588 126096  48760 S   6.7   0.8   0:03.95 ray::DashboardA
+
+top - 08:21:03 up 13:05,  1 user,  load average: 4.99, 4.77, 4.45
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.7 us, 39.5 sy, 47.3 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    200.2 free,  11172.2 used,   5090.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4778.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6903648   1.1g  91452 R  80.4   7.0   1:07.79 ray::MapBatches
+ 134795 sree-ha+  35  15 6888124   1.4g  91636 R  79.4   9.1   1:08.10 ray::MapBatches
+ 134674 sree-ha+  35  15 6896580   1.0g  93692 R  77.5   6.3   1:07.84 ray::MapBatches
+ 134794 sree-ha+  35  15 6864216   1.1g  91448 S  72.5   7.2   1:06.10 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 891788 253752 S  20.6   5.5  58:39.93 gnome-shell
+
+top - 08:21:04 up 13:05,  1 user,  load average: 5.07, 4.79, 4.45
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.1 us, 24.9 sy, 57.7 ni,  1.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    200.2 free,  11172.2 used,   5090.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4778.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6863264 985.6m  91636 S  81.4   6.2   1:08.93 ray::MapBatches
+ 134673 sree-ha+  35  15 6881752   1.1g  91452 S  72.5   7.0   1:08.53 ray::MapBatches
+ 134794 sree-ha+  35  15 6864216   1.1g  91448 S  70.6   7.2   1:06.82 ray::MapBatches
+ 134674 sree-ha+  35  15 6871844   1.0g  93692 S  68.6   6.3   1:08.54 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 891788 253752 S  30.4   5.5  58:40.24 gnome-shell
+
+top - 08:21:05 up 13:05,  1 user,  load average: 5.07, 4.79, 4.45
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.9 us, 27.1 sy, 65.5 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1017.2 free,  10300.8 used,   5144.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5650.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6863264   1.0g  91636 S  83.5   6.3   1:09.79 ray::MapBatches
+ 134674 sree-ha+  35  15 6871844   1.0g  93692 S  81.6   6.3   1:09.38 ray::MapBatches
+ 134794 sree-ha+  35  15 6864216   1.1g  91448 S  78.6   7.3   1:07.63 ray::MapBatches
+ 134673 sree-ha+  35  15 6881752   1.1g  91452 S  65.0   7.0   1:09.20 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130520  89604 S  33.0   0.8   0:45.05 code
+
+top - 08:21:06 up 13:05,  1 user,  load average: 5.07, 4.79, 4.45
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.2 us, 27.0 sy, 66.8 ni,  1.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1017.2 free,  10300.8 used,   5144.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5650.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6881752   1.1g  91452 S  87.1   6.9   1:10.08 ray::MapBatches
+ 134795 sree-ha+  35  15 6863264   1.0g  91636 S  84.2   6.3   1:10.64 ray::MapBatches
+ 134674 sree-ha+  35  15 6871844 992.3m  93692 S  80.2   6.2   1:10.19 ray::MapBatches
+ 134794 sree-ha+  35  15 6864216   1.1g  91448 S  76.2   7.3   1:08.40 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130536  89604 S  28.7   0.8   0:45.34 code
+
+top - 08:21:07 up 13:05,  1 user,  load average: 5.07, 4.79, 4.45
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.2 us, 37.8 sy, 49.4 ni,  4.6 id,  0.2 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :  15950.9 total,   1017.2 free,  10300.8 used,   5144.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5650.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6881752   1.1g  91452 S  77.5   7.0   1:10.87 ray::MapBatches
+ 134794 sree-ha+  35  15 6861244 973620  91448 S  73.5   6.0   1:09.15 ray::MapBatches
+ 134674 sree-ha+  35  15 6869796 865772  93692 S  72.5   5.3   1:10.93 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144 837760  91668 S  66.7   5.1   1:11.32 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130552  89604 S  25.5   0.8   0:45.60 code
+
+top - 08:21:08 up 13:05,  1 user,  load average: 5.07, 4.79, 4.45
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.8 us, 52.3 sy, 34.9 ni,  2.5 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2147.0 free,   8790.2 used,   5525.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7160.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6869796 649100  93692 S  90.5   4.0   1:11.88 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144 641716  91668 S  78.1   3.9   1:12.14 ray::MapBatches
+ 134794 sree-ha+  35  15 6861244 694248  91448 R  72.4   4.3   1:09.91 ray::MapBatches
+ 134673 sree-ha+  35  15 6878680 873392  91452 S  70.5   5.3   1:11.61 ray::MapBatches
+ 131005 sree-ha+  20   0 2664964 184468 100124 S   8.6   1.1   0:10.18 Isolated Web Co
+
+top - 08:21:09 up 13:05,  1 user,  load average: 5.06, 4.79, 4.46
+Tasks: 278 total,   7 running, 271 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us, 48.3 sy, 43.2 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   2147.0 free,   8790.2 used,   5525.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7160.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6878680 677588  91452 R  96.1   4.1   1:12.60 ray::MapBatches
+ 134674 sree-ha+  35  15 6869796 898444  93692 R  89.3   5.5   1:12.80 ray::MapBatches
+ 134794 sree-ha+  35  15 6861244 969708  91448 R  88.3   5.9   1:10.82 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144 876540  91668 R  83.5   5.4   1:13.00 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 210524  86528 S   4.9   1.3   0:07.20 python
+
+top - 08:21:10 up 13:05,  1 user,  load average: 5.06, 4.79, 4.46
+Tasks: 278 total,   7 running, 271 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 18.5 us, 40.3 sy, 41.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st
+MiB Mem :  15950.9 total,   2147.0 free,   8790.2 used,   5525.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   7160.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6869796   1.0g  93692 R  75.2   6.5   1:13.62 ray::MapBatches
+ 134794 sree-ha+  35  15 6861244   1.1g  91448 R  74.3   6.9   1:11.63 ray::MapBatches
+ 134673 sree-ha+  35  15 6878680 844768  91452 R  71.6   5.2   1:13.38 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144 980.6m  91668 R  59.6   6.1   1:13.65 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 891788 253752 R  19.3   5.5  58:40.61 gnome-shell
+
+top - 08:21:11 up 13:05,  1 user,  load average: 5.06, 4.79, 4.46
+Tasks: 278 total,   5 running, 273 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 18.3 us, 43.5 sy, 37.9 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st
+MiB Mem :  15950.9 total,   1127.1 free,   9806.2 used,   5528.9 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6144.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6861244 665412  91448 S  69.4   4.1   1:12.38 ray::MapBatches
+ 134674 sree-ha+  35  15 6869796   1.2g  93692 R  63.0   7.6   1:14.30 ray::MapBatches
+ 134673 sree-ha+  35  15 6878680 998860  91452 R  61.1   6.1   1:14.04 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144   1.1g  91668 R  59.3   6.9   1:14.29 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 891788 253752 S  21.3   5.5  58:40.84 gnome-shell
+
+top - 08:21:12 up 13:05,  1 user,  load average: 5.06, 4.79, 4.46
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.3 us, 34.0 sy, 41.1 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.4 si,  0.0 st
+MiB Mem :  15950.9 total,   1127.1 free,   9806.2 used,   5528.9 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6144.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6878680   1.1g  91452 R  73.6   6.9   1:14.82 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144   1.2g  91668 S  65.1   7.6   1:14.98 ray::MapBatches
+ 134674 sree-ha+  35  15 6869796   1.2g  93692 S  52.8   7.9   1:14.86 ray::MapBatches
+ 134794 sree-ha+  35  15 6861244 770820  91448 S  46.2   4.7   1:12.87 ray::MapBatches
+ 133780 sree-ha+  20   0  461576 124280  47416 S  23.6   0.8   0:06.60 python3
+
+top - 08:21:13 up 13:05,  1 user,  load average: 5.22, 4.83, 4.47
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.5 us, 35.3 sy, 54.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1127.1 free,   9806.2 used,   5528.9 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6144.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6869796 963948  93692 S  75.0   5.9   1:15.76 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144 928916  91668 S  75.0   5.7   1:15.88 ray::MapBatches
+ 134794 sree-ha+  35  15 6861244 920912  91448 S  73.3   5.6   1:13.75 ray::MapBatches
+ 134673 sree-ha+  35  15 6878680 743560  91452 S  70.8   4.6   1:15.67 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 210744  86528 S   9.2   1.3   0:07.60 python
+
+top - 08:21:15 up 13:06,  1 user,  load average: 5.22, 4.83, 4.47
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.0 us, 30.6 sy, 58.4 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1109.0 free,   9824.3 used,   5529.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6126.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6878680 970648  91452 S  84.5   5.9   1:16.60 ray::MapBatches
+ 134674 sree-ha+  35  15 6869796   1.0g  93692 S  79.1   6.3   1:16.63 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144 840736  91668 S  79.1   5.1   1:16.75 ray::MapBatches
+ 134794 sree-ha+  35  15 6861244   1.1g  91448 S  72.7   7.0   1:14.55 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 210744  86528 S  10.9   1.3   0:07.72 python
+
+top - 08:21:16 up 13:06,  1 user,  load average: 5.22, 4.83, 4.47
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.5 us, 32.4 sy, 59.8 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1109.0 free,   9824.3 used,   5529.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6126.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6858144   1.1g  91668 S  83.0   7.2   1:17.68 ray::MapBatches
+ 134674 sree-ha+  35  15 6869796   1.1g  93692 S  82.1   7.4   1:17.55 ray::MapBatches
+ 134794 sree-ha+  35  15 6861244   1.1g  91448 S  78.6   7.2   1:15.43 ray::MapBatches
+ 134673 sree-ha+  35  15 6878680   1.0g  91452 S  74.1   6.3   1:17.43 ray::MapBatches
+ 133742 sree-ha+  20   0  462328  63220  20780 S   5.4   0.4   0:04.64 gcs_server
+
+top - 08:21:17 up 13:06,  1 user,  load average: 5.22, 4.83, 4.47
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 18.8 us, 42.2 sy, 38.8 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1109.0 free,   9824.3 used,   5529.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6126.7 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6869796   1.2g  93692 S  75.7   7.8   1:18.33 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144 857096  91668 R  75.7   5.2   1:18.46 ray::MapBatches
+ 134673 sree-ha+  35  15 6878680   1.1g  91452 S  68.9   7.4   1:18.14 ray::MapBatches
+ 134794 sree-ha+  35  15 6861244   1.0g  91448 S  67.0   6.6   1:16.12 ray::MapBatches
+ 131005 sree-ha+  20   0 2664964 184796 100124 S  18.4   1.1   0:10.78 Isolated Web Co
+
+top - 08:21:18 up 13:06,  1 user,  load average: 5.22, 4.83, 4.47
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.2 us, 40.5 sy, 47.8 ni,  0.3 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st
+MiB Mem :  15950.9 total,    767.1 free,  10166.1 used,   5529.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5784.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6869796   1.3g  93692 S  84.6   8.3   1:19.21 ray::MapBatches
+ 134673 sree-ha+  35  15 6878680   1.2g  91452 S  77.9   7.5   1:18.95 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144 873064  91668 S  63.5   5.3   1:19.12 ray::MapBatches
+ 134794 sree-ha+  35  15 6861244 989.5m  91448 S  57.7   6.2   1:16.72 ray::MapBatches
+ 133780 sree-ha+  20   0  461576 124320  47416 S  29.8   0.8   0:07.03 python3
+
+top - 08:21:19 up 13:06,  1 user,  load average: 5.28, 4.85, 4.48
+Tasks: 278 total,   5 running, 273 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.2 us, 44.3 sy, 43.8 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,    767.1 free,  10166.1 used,   5529.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5784.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6878680   1.4g  91452 S  98.1   8.7   1:19.97 ray::MapBatches
+ 134794 sree-ha+  35  15 6946384   1.0g  91448 R  87.5   6.5   1:17.63 ray::MapBatches
+ 134674 sree-ha+  35  15 6892020   1.2g  93692 R  86.5   7.7   1:20.11 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144   1.1g  91668 S  76.9   7.3   1:19.92 ray::MapBatches
+   1510 sree-ha+  20   0 5705632 891848 253752 R  27.9   5.5  58:41.27 gnome-shell
+
+top - 08:21:20 up 13:06,  1 user,  load average: 5.28, 4.85, 4.48
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 25.4 us, 29.3 sy, 44.6 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    767.1 free,  10166.1 used,   5529.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5784.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1510 sree-ha+  20   0 5705616 891884 253752 S  67.6   5.5  58:42.00 gnome-shell
+ 134673 sree-ha+  35  15 6938292   1.3g  91452 R  64.8   8.1   1:20.67 ray::MapBatches
+ 134674 sree-ha+  35  15 6870820   1.1g  93692 S  64.8   7.3   1:20.81 ray::MapBatches
+ 134794 sree-ha+  35  15 6856124   1.2g  91448 S  62.0   7.7   1:18.30 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144   1.2g  91668 S  61.1   7.5   1:20.58 ray::MapBatches
+
+top - 08:21:21 up 13:06,  1 user,  load average: 5.28, 4.85, 4.48
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 29.3 us, 46.2 sy, 24.4 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    154.9 free,  11052.8 used,   5254.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4898.2 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6856124   1.4g  91448 S  70.9   8.9   1:19.03 ray::MapBatches
+ 134674 sree-ha+  35  15 6870820   1.3g  93692 S  68.9   8.1   1:21.52 ray::MapBatches
+ 134673 sree-ha+  35  15 6857308   1.2g  91452 S  66.0   7.9   1:21.35 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892000 253752 S  60.2   5.5  58:42.62 gnome-shell
+ 134795 sree-ha+  35  15 6858144   1.2g  91668 S  55.3   7.8   1:21.15 ray::MapBatches
+
+top - 08:21:22 up 13:06,  1 user,  load average: 5.28, 4.85, 4.48
+Tasks: 278 total,   5 running, 273 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 20.0 us, 59.5 sy, 20.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    154.9 free,  11052.8 used,   5254.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4898.2 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6857308   1.4g  91452 S  73.8   8.9   1:22.14 ray::MapBatches
+ 134795 sree-ha+  35  15 6858144   1.4g  91668 S  72.0   9.0   1:21.92 ray::MapBatches
+ 134794 sree-ha+  35  15 6856124   1.5g  91448 S  68.2   9.7   1:19.76 ray::MapBatches
+ 134674 sree-ha+  35  15 6870820   1.4g  93692 S  62.6   9.1   1:22.19 ray::MapBatches
+   1510 sree-ha+  20   0 5705632 892000 253752 R  43.9   5.5  58:43.09 gnome-shell
+
+top - 08:21:23 up 13:06,  1 user,  load average: 5.28, 4.85, 4.48
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 23.6 us, 53.4 sy, 21.9 ni,  0.2 id,  0.2 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,    154.9 free,  11052.8 used,   5254.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4898.2 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6858144   1.5g  91668 S  64.7   9.6   1:22.58 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892000 253752 R  63.7   5.5  58:43.74 gnome-shell
+ 134794 sree-ha+  35  15 6943056   1.6g  91448 R  56.9  10.2   1:20.34 ray::MapBatches
+ 134673 sree-ha+  35  15 6857308   1.5g  91452 S  54.9   9.6   1:22.70 ray::MapBatches
+ 134674 sree-ha+  35  15 6870820   1.5g  93692 S  50.0   9.7   1:22.70 ray::MapBatches
+
+top - 08:21:24 up 13:06,  1 user,  load average: 5.26, 4.85, 4.48
+Tasks: 278 total,   5 running, 273 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.5 us, 31.8 sy, 43.2 ni,  0.3 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st
+MiB Mem :  15950.9 total,    672.3 free,  11618.6 used,   4171.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4332.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6956760   1.8g  93692 R  68.9  11.2   1:23.41 ray::MapBatches
+ 134673 sree-ha+  35  15 6948380   1.2g  91452 R  64.1   7.7   1:23.36 ray::MapBatches
+ 134794 sree-ha+  35  15 6900416   1.0g  91448 R  64.1   6.4   1:21.00 ray::MapBatches
+ 134795 sree-ha+  35  15 6923192   1.6g  91668 R  54.4  10.5   1:23.14 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892000 253752 S  52.4   5.5  58:44.28 gnome-shell
+
+top - 08:21:25 up 13:06,  1 user,  load average: 5.26, 4.85, 4.48
+Tasks: 278 total,   6 running, 272 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 19.4 us, 27.9 sy, 52.4 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    672.3 free,  11618.6 used,   4171.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4332.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6969956   1.2g  93692 R  81.4   7.5   1:24.24 ray::MapBatches
+ 134794 sree-ha+  35  15 6875448   1.0g  91448 S  73.5   6.3   1:21.75 ray::MapBatches
+ 134673 sree-ha+  35  15 6927840   1.1g  91452 R  68.6   7.2   1:24.06 ray::MapBatches
+ 134795 sree-ha+  35  15 6945500   1.1g  91668 R  64.7   7.2   1:23.80 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892004 253752 R  52.9   5.5  58:44.82 gnome-shell
+
+top - 08:21:26 up 13:06,  1 user,  load average: 5.26, 4.85, 4.48
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 25.9 us, 22.4 sy, 50.7 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    672.3 free,  11618.6 used,   4171.2 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4332.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1510 sree-ha+  20   0 5705616 892008 253752 S  77.7   5.5  58:45.62 gnome-shell
+ 134794 sree-ha+  35  15 6875448   1.0g  91448 S  70.9   6.3   1:22.48 ray::MapBatches
+ 134673 sree-ha+  35  15 6860380   1.1g  91452 S  65.0   6.9   1:24.73 ray::MapBatches
+ 134795 sree-ha+  35  15 6861280   1.1g  91668 S  57.3   6.8   1:24.39 ray::MapBatches
+ 134674 sree-ha+  35  15 6873892   1.1g  93692 S  52.4   7.0   1:24.78 ray::MapBatches
+
+top - 08:21:27 up 13:06,  1 user,  load average: 5.26, 4.85, 4.48
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 18.7 us, 24.1 sy, 57.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1874.5 free,  10282.0 used,   4305.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5668.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6860380   1.1g  91452 S  69.9   6.8   1:25.45 ray::MapBatches
+ 134794 sree-ha+  35  15 6875448 997.0m  91448 S  66.0   6.3   1:23.16 ray::MapBatches
+ 134674 sree-ha+  35  15 6873892   1.1g  93692 S  64.1   6.9   1:25.44 ray::MapBatches
+ 134795 sree-ha+  35  15 6861280   1.1g  91668 S  64.1   6.8   1:25.05 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892008 253752 S  57.3   5.5  58:46.21 gnome-shell
+
+top - 08:21:28 up 13:06,  1 user,  load average: 5.26, 4.85, 4.48
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 19.3 us, 23.4 sy, 56.8 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1874.5 free,  10282.0 used,   4305.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5668.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6860380   1.1g  91452 S  81.4   6.8   1:26.28 ray::MapBatches
+ 134795 sree-ha+  35  15 6861280   1.0g  91668 S  65.7   6.7   1:25.72 ray::MapBatches
+ 134674 sree-ha+  35  15 6873892   1.1g  93692 S  64.7   6.9   1:26.10 ray::MapBatches
+ 134794 sree-ha+  35  15 6875448   1.0g  91448 S  59.8   6.3   1:23.77 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892008 253752 R  54.9   5.5  58:46.77 gnome-shell
+
+top - 08:21:29 up 13:06,  1 user,  load average: 5.32, 4.87, 4.49
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.1 us, 23.8 sy, 62.5 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1874.5 free,  10282.0 used,   4305.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5668.9 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6873892   1.1g  93692 S  86.4   6.9   1:26.99 ray::MapBatches
+ 134795 sree-ha+  35  15 6861280   1.0g  91668 S  79.6   6.5   1:26.54 ray::MapBatches
+ 134794 sree-ha+  35  15 6873400   1.0g  91448 S  72.8   6.3   1:24.52 ray::IDLE
+ 134673 sree-ha+  35  15 6860380   1.0g  91452 S  65.0   6.6   1:26.95 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892000 253752 R  35.9   5.5  58:47.14 gnome-shell
+
+top - 08:21:30 up 13:06,  1 user,  load average: 5.32, 4.87, 4.49
+Tasks: 278 total,   5 running, 273 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.6 us, 32.7 sy, 53.8 ni,  2.7 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1951.6 free,   9915.6 used,   4594.9 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6035.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6872376 736772  91452 R  80.6   4.5   1:25.35 ray::MapBatches
+ 134795 sree-ha+  35  15 6861280   1.0g  91668 S  78.6   6.5   1:27.35 ray::MapBatches
+ 134674 sree-ha+  35  15 6871844   1.1g  93692 R  75.7   6.9   1:27.77 ray::MapBatches
+ 134673 sree-ha+  35  15 6857348   1.0g  91456 R  66.0   6.7   1:27.63 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892000 253752 S  25.2   5.5  58:47.40 gnome-shell
+
+top - 08:21:31 up 13:06,  1 user,  load average: 5.32, 4.87, 4.49
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 20.7 us, 46.8 sy, 31.5 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   1951.6 free,   9915.6 used,   4594.9 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6035.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6857348 529800  91456 S  75.5   3.2   1:28.40 ray::MapBatches
+ 134794 sree-ha+  35  15 6872376   1.0g  91452 R  71.6   6.7   1:26.08 ray::MapBatches
+ 134674 sree-ha+  35  15 6871972 802016  93696 S  65.7   4.9   1:28.44 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892000 253752 S  60.8   5.5  58:48.02 gnome-shell
+ 134795 sree-ha+  35  15 6859272 837004  91672 S  59.8   5.1   1:27.96 ray::MapBatches
+
+top - 08:21:32 up 13:06,  1 user,  load average: 5.32, 4.87, 4.49
+Tasks: 278 total,   5 running, 273 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.4 us, 38.7 sy, 45.1 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1951.6 free,   9915.6 used,   4594.9 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6035.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6871972 826772  93696 R  88.2   5.1   1:29.34 ray::MapBatches
+ 134795 sree-ha+  35  15 6859272 785252  91672 R  80.4   4.8   1:28.78 ray::MapBatches
+ 134794 sree-ha+  35  15 6872376 927744  91452 S  75.5   5.7   1:26.85 ray::MapBatches
+ 134673 sree-ha+  35  15 6857348 812224  91456 R  73.5   5.0   1:29.15 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892000 253752 R  33.3   5.5  58:48.36 gnome-shell
+
+top - 08:21:33 up 13:06,  1 user,  load average: 5.32, 4.87, 4.49
+Tasks: 278 total,   6 running, 272 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 17.7 us, 49.4 sy, 32.4 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1505.3 free,  10175.7 used,   4781.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5775.2 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6871972   1.1g  93696 R  79.4   7.0   1:30.19 ray::MapBatches
+ 134795 sree-ha+  35  15 6859272 964392  91672 R  79.4   5.9   1:29.63 ray::MapBatches
+ 134794 sree-ha+  35  15 6872376   1.2g  91452 S  69.2   7.6   1:27.59 ray::MapBatches
+ 134673 sree-ha+  35  15 6857348 985536  91456 R  54.2   6.0   1:29.73 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892000 253752 R  29.0   5.5  58:48.67 gnome-shell
+
+top - 08:21:34 up 13:06,  1 user,  load average: 5.61, 4.94, 4.52
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 18.6 us, 29.4 sy, 51.2 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1505.3 free,  10175.7 used,   4781.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5775.2 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6857348 743616  91456 S  83.5   4.6   1:30.59 ray::MapBatches
+ 134795 sree-ha+  35  15 6859272   1.2g  91672 S  73.8   7.7   1:30.39 ray::MapBatches
+ 134674 sree-ha+  35  15 6871972 800752  93696 S  68.0   4.9   1:30.89 ray::MapBatches
+ 134794 sree-ha+  35  15 6872376   1.0g  91452 S  60.2   6.7   1:28.21 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892000 253752 S  51.5   5.5  58:49.20 gnome-shell
+
+top - 08:21:35 up 13:06,  1 user,  load average: 5.61, 4.94, 4.52
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.0 us, 37.2 sy, 49.3 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1505.3 free,  10175.7 used,   4781.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5775.2 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6859272   1.0g  91672 S  89.3   6.5   1:31.31 ray::MapBatches
+ 134673 sree-ha+  35  15 6857348   1.1g  91456 S  80.6   6.8   1:31.42 ray::MapBatches
+ 134674 sree-ha+  35  15 6871972   1.1g  93696 S  75.7   7.1   1:31.67 ray::MapBatches
+ 134794 sree-ha+  35  15 6872376   1.3g  91452 S  74.8   8.5   1:28.98 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892000 253752 S  28.2   5.5  58:49.49 gnome-shell
+
+top - 08:21:36 up 13:06,  1 user,  load average: 5.61, 4.94, 4.52
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.1 us, 39.0 sy, 54.9 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1320.4 free,  10360.4 used,   4781.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5590.5 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6894904   1.2g  91452 R  87.4   7.5   1:29.88 ray::MapBatches
+ 134673 sree-ha+  35  15 6857348 794240  91456 S  86.4   4.9   1:32.31 ray::MapBatches
+ 134674 sree-ha+  35  15 6871972   1.2g  93696 S  86.4   7.4   1:32.56 ray::MapBatches
+ 134795 sree-ha+  35  15 6859272   1.3g  91672 S  85.4   8.4   1:32.19 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892000 253752 R   6.8   5.5  58:49.56 gnome-shell
+
+top - 08:21:37 up 13:06,  1 user,  load average: 5.61, 4.94, 4.52
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 20.5 us, 34.2 sy, 45.1 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1320.4 free,  10360.4 used,   4781.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5590.5 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6871972   1.1g  93696 S  74.8   7.2   1:33.33 ray::MapBatches
+ 134795 sree-ha+  35  15 6859272   1.0g  91672 S  74.8   6.3   1:32.96 ray::MapBatches
+ 134794 sree-ha+  35  15 6856124   1.0g  91452 S  68.0   6.7   1:30.58 ray::MapBatches
+ 134673 sree-ha+  35  15 6857348   1.1g  91456 R  67.0   7.2   1:33.00 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892000 253752 S  39.8   5.5  58:49.97 gnome-shell
+
+top - 08:21:38 up 13:06,  1 user,  load average: 5.64, 4.96, 4.52
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.5 us, 37.7 sy, 50.1 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1320.4 free,  10360.4 used,   4781.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5590.5 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6871964   1.0g  93696 S  87.5   6.4   1:34.24 ray::MapBatches
+ 134795 sree-ha+  35  15 6946420   1.0g  91672 R  81.7   6.5   1:33.81 ray::MapBatches
+ 134794 sree-ha+  35  15 6856124   1.4g  91452 S  73.1   8.9   1:31.34 ray::MapBatches
+ 134673 sree-ha+  35  15 6858332   1.0g  91456 S  68.3   6.4   1:33.71 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892000 253752 S  31.7   5.5  58:50.30 gnome-shell
+
+top - 08:21:39 up 13:06,  1 user,  load average: 5.64, 4.96, 4.52
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.7 us, 45.4 sy, 45.4 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    728.3 free,  10952.6 used,   4781.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4998.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6860256   1.2g  91672 S  85.7   7.6   1:34.71 ray::MapBatches
+ 134674 sree-ha+  35  15 6871964   1.2g  93696 S  81.9   8.0   1:35.10 ray::MapBatches
+ 134673 sree-ha+  35  15 6858332   1.4g  91456 S  81.0   8.8   1:34.56 ray::MapBatches
+ 134794 sree-ha+  35  15 6950212   1.2g  91452 R  81.0   7.6   1:32.19 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892052 253752 S  15.2   5.5  58:50.46 gnome-shell
+
+top - 08:21:40 up 13:06,  1 user,  load average: 5.64, 4.96, 4.52
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.3 us, 57.3 sy, 28.9 ni,  0.0 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    728.3 free,  10952.6 used,   4781.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4998.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6860256   1.3g  91672 S  90.3   8.6   1:35.64 ray::MapBatches
+ 134674 sree-ha+  35  15 6871964   1.4g  93696 S  82.5   9.2   1:35.95 ray::MapBatches
+ 134673 sree-ha+  35  15 6860812   1.4g  91456 D  74.8   9.2   1:35.33 ray::MapBatches
+ 134794 sree-ha+  35  15 6858172   1.1g  91452 S  69.9   6.9   1:32.91 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 891988 253688 S  32.0   5.5  58:50.79 gnome-shell
+
+top - 08:21:41 up 13:06,  1 user,  load average: 5.64, 4.96, 4.52
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.9 us, 49.9 sy, 37.5 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,    728.3 free,  10952.6 used,   4781.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4998.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6860256   1.5g  91672 S  84.6   9.7   1:36.52 ray::MapBatches
+ 134674 sree-ha+  35  15 6871964   1.6g  93696 S  76.9  10.0   1:36.75 ray::MapBatches
+ 134673 sree-ha+  35  15 6942680   1.5g  91456 R  73.1   9.7   1:36.09 ray::MapBatches
+ 134794 sree-ha+  35  15 6858172   1.0g  91452 S  70.2   6.7   1:33.64 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 891988 253688 S  21.2   5.5  58:51.01 gnome-shell
+
+top - 08:21:42 up 13:06,  1 user,  load average: 5.64, 4.96, 4.52
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.6 us, 33.7 sy, 59.2 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    966.4 free,  10852.6 used,   4643.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5098.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6954832   1.1g  93696 R  85.6   7.3   1:37.64 ray::MapBatches
+ 134795 sree-ha+  35  15 6924524   1.6g  91672 R  84.6  10.4   1:37.40 ray::MapBatches
+ 134673 sree-ha+  35  15 6861404   1.0g  91456 S  83.7   6.5   1:36.96 ray::MapBatches
+ 134794 sree-ha+  35  15 6858172   1.0g  91452 S  73.1   6.7   1:34.40 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130424  89348 S  18.3   0.8   0:47.42 code
+
+top - 08:21:43 up 13:06,  1 user,  load average: 5.91, 5.03, 4.55
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.7 us, 24.6 sy, 69.0 ni,  0.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    966.4 free,  10852.6 used,   4643.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5098.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6863328   1.0g  91672 S  86.3   6.6   1:38.28 ray::MapBatches
+ 134674 sree-ha+  35  15 6875036   1.0g  93696 S  83.3   6.7   1:38.49 ray::MapBatches
+ 134794 sree-ha+  35  15 6858172   1.0g  91452 S  82.4   6.6   1:35.24 ray::MapBatches
+ 134673 sree-ha+  35  15 6861404   1.0g  91456 S  81.4   6.3   1:37.79 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130436  89348 S  21.6   0.8   0:47.64 code
+
+top - 08:21:45 up 13:06,  1 user,  load average: 5.91, 5.03, 4.55
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us, 27.8 sy, 63.4 ni,  2.7 id,  0.2 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   1454.1 free,  10122.5 used,   4885.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5828.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6863328   1.0g  91672 S  87.3   6.5   1:39.17 ray::MapBatches
+ 134674 sree-ha+  35  15 6875036   1.0g  93696 S  78.4   6.7   1:39.29 ray::MapBatches
+ 134673 sree-ha+  35  15 6861404   1.0g  91456 S  77.5   6.3   1:38.58 ray::MapBatches
+ 134794 sree-ha+  35  15 6858172   1.0g  91452 S  71.6   6.7   1:35.97 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130452  89348 S  27.5   0.8   0:47.92 code
+
+top - 08:21:46 up 13:06,  1 user,  load average: 5.91, 5.03, 4.55
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us, 37.4 sy, 54.7 ni,  2.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1454.1 free,  10122.5 used,   4885.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5828.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6858172 795292  91452 R  89.3   4.9   1:36.89 ray::MapBatches
+ 134674 sree-ha+  35  15 6875036   1.0g  93696 S  81.6   6.7   1:40.13 ray::MapBatches
+ 134795 sree-ha+  35  15 6863328   1.0g  91672 S  79.6   6.5   1:39.99 ray::MapBatches
+ 134673 sree-ha+  35  15 6859396   1.0g  91456 S  69.9   6.7   1:39.30 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130464  89348 S  20.4   0.8   0:48.13 code
+
+top - 08:21:47 up 13:06,  1 user,  load average: 5.91, 5.03, 4.55
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.4 us, 41.5 sy, 53.1 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1454.1 free,  10122.5 used,   4885.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5828.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6858172   1.3g  91452 S  92.2   8.1   1:37.83 ray::MapBatches
+ 134673 sree-ha+  35  15 6859396 812568  91456 R  87.3   5.0   1:40.19 ray::MapBatches
+ 134674 sree-ha+  35  15 6875036   1.1g  93696 S  79.4   6.8   1:40.94 ray::MapBatches
+ 134795 sree-ha+  35  15 6861280   1.0g  91672 R  77.5   6.5   1:40.78 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130476  89348 S  19.6   0.8   0:48.33 code
+
+top - 08:21:48 up 13:06,  1 user,  load average: 5.91, 5.03, 4.55
+Tasks: 278 total,   1 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.8 us, 39.2 sy, 44.8 ni,  3.8 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   1551.1 free,   9722.4 used,   5188.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6228.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6858172   1.0g  91452 S  93.1   6.3   1:38.78 ray::MapBatches
+ 134674 sree-ha+  35  15 6872988 970048  93696 S  84.3   5.9   1:41.80 ray::MapBatches
+ 134673 sree-ha+  35  15 6859396   1.2g  91456 S  80.4   7.6   1:41.01 ray::MapBatches
+ 134795 sree-ha+  35  15 6860296 691692  91672 S  56.9   4.2   1:41.36 ray::MapBatches
+ 134321 sree-ha+  20   0 2223412 120956  48792 S  22.5   0.7   0:03.90 ray::DashboardA
+
+top - 08:21:49 up 13:06,  1 user,  load average: 5.76, 5.01, 4.54
+Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.4 us, 42.1 sy, 45.3 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1551.1 free,   9722.4 used,   5188.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6228.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6859396 929212  91456 S  80.4   5.7   1:41.87 ray::MapBatches
+ 134674 sree-ha+  35  15 6872988 938008  93696 R  77.6   5.7   1:42.63 ray::MapBatches
+ 134795 sree-ha+  35  15 6860296 787240  91672 R  71.0   4.8   1:42.12 ray::MapBatches
+ 134794 sree-ha+  35  15 6858172   1.2g  91452 S  65.4   7.8   1:39.48 ray::MapBatches
+ 133780 sree-ha+  20   0  461576 124304  47416 S  20.6   0.8   0:07.92 python3
+
+top - 08:21:50 up 13:06,  1 user,  load average: 5.76, 5.01, 4.54
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.6 us, 34.5 sy, 52.7 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1551.1 free,   9722.4 used,   5188.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6228.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6860296   1.1g  91672 S  86.4   7.2   1:43.01 ray::MapBatches
+ 134673 sree-ha+  35  15 6859396   1.0g  91456 S  85.4   6.6   1:42.75 ray::MapBatches
+ 134674 sree-ha+  35  15 6872988   1.1g  93696 S  82.5   7.1   1:43.48 ray::MapBatches
+ 134794 sree-ha+  35  15 6858172   1.3g  91452 R  69.9   8.2   1:40.20 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 891860 253688 S  20.4   5.5  58:51.41 gnome-shell
+
+top - 08:21:51 up 13:06,  1 user,  load average: 5.76, 5.01, 4.54
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.7 us, 32.4 sy, 59.7 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1348.0 free,   9918.6 used,   5195.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6032.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6859396   1.3g  91456 S  87.5   8.3   1:43.66 ray::MapBatches
+ 134794 sree-ha+  35  15 6858172 851552  91452 S  86.5   5.2   1:41.10 ray::MapBatches
+ 134795 sree-ha+  35  15 6860296 799936  91672 S  86.5   4.9   1:43.91 ray::MapBatches
+ 134674 sree-ha+  35  15 6872988   1.1g  93696 S  85.6   6.8   1:44.37 ray::MapBatches
+ 130278 sree-ha+  20   0 3536568 601284 279548 S   6.7   3.7   1:10.45 firefox
+
+top - 08:21:52 up 13:06,  1 user,  load average: 5.76, 5.01, 4.54
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.2 us, 43.2 sy, 49.1 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1348.0 free,   9918.6 used,   5195.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6032.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6863724   1.2g  91456 R  85.7   7.4   1:44.56 ray::MapBatches
+ 134795 sree-ha+  35  15 6860296 944264  91672 S  83.8   5.8   1:44.79 ray::MapBatches
+ 134674 sree-ha+  35  15 6872988 621456  93696 R  82.9   3.8   1:45.24 ray::MapBatches
+ 134794 sree-ha+  35  15 6858172   1.1g  91452 S  80.0   7.0   1:41.94 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 211788  86528 S   4.8   1.3   0:09.63 python
+
+top - 08:21:53 up 13:06,  1 user,  load average: 5.76, 5.01, 4.54
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 13.4 us, 36.0 sy, 49.9 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1348.0 free,   9918.6 used,   5195.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6032.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6904400   1.0g  91452 R  78.4   6.4   1:42.74 ray::MapBatches
+ 134795 sree-ha+  35  15 6860296   1.2g  91672 S  75.5   7.6   1:45.56 ray::MapBatches
+ 134673 sree-ha+  35  15 6860380   1.1g  91456 S  72.5   6.7   1:45.30 ray::MapBatches
+ 134674 sree-ha+  35  15 6872988   1.0g  93696 S  71.6   6.7   1:45.97 ray::MapBatches
+ 114505 root      20   0       0      0      0 I  11.8   0.0   0:15.59 kworker/u16:0-flush-253:0
+
+top - 08:21:54 up 13:06,  1 user,  load average: 5.70, 5.01, 4.55
+Tasks: 278 total,   3 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.0 us, 41.0 sy, 51.6 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    455.2 free,  10811.6 used,   5195.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5139.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6915856   1.2g  91672 R  87.5   7.6   1:46.47 ray::MapBatches
+ 134673 sree-ha+  35  15 6860380   1.4g  91456 S  83.7   9.3   1:46.17 ray::MapBatches
+ 134794 sree-ha+  35  15 6859196   1.3g  91452 S  80.8   8.1   1:43.58 ray::MapBatches
+ 134674 sree-ha+  35  15 6894644 969900  93696 R  78.8   5.9   1:46.79 ray::MapBatches
+ 133780 sree-ha+  20   0  461576 124340  47416 S  12.5   0.8   0:08.13 python3
+
+top - 08:21:55 up 13:06,  1 user,  load average: 5.70, 5.01, 4.55
+Tasks: 278 total,   2 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.7 us, 60.5 sy, 31.4 ni,  0.2 id,  0.2 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    455.2 free,  10811.6 used,   5195.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5139.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6859196   1.5g  91452 S  89.4   9.8   1:44.51 ray::MapBatches
+ 134795 sree-ha+  35  15 6861280   1.0g  91672 S  83.7   6.3   1:47.34 ray::MapBatches
+ 134673 sree-ha+  35  15 6860380   1.5g  91456 S  82.7   9.8   1:47.03 ray::MapBatches
+ 134674 sree-ha+  35  15 6865820   1.1g  93696 S  82.7   6.8   1:47.65 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 211832  86528 S   5.8   1.3   0:09.86 python
+
+top - 08:21:56 up 13:06,  1 user,  load average: 5.70, 5.01, 4.55
+Tasks: 280 total,   3 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.3 us, 55.8 sy, 38.2 ni,  0.2 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    455.2 free,  10811.6 used,   5195.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5139.3 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6861280   1.2g  91672 S  93.1   7.6   1:48.29 ray::MapBatches
+ 134674 sree-ha+  35  15 6865820   1.3g  93696 S  89.2   8.0   1:48.56 ray::MapBatches
+ 134794 sree-ha+  35  15 6859196   1.6g  91452 S  84.3  10.5   1:45.37 ray::MapBatches
+ 134673 sree-ha+  35  15 6862428   1.6g  91456 R  82.4  10.0   1:47.87 ray::MapBatches
+ 131301 root      20   0       0      0      0 I   6.9   0.0   0:01.69 kworker/u16:2-ext4-rsv-conversion
+
+top - 08:21:57 up 13:06,  1 user,  load average: 5.70, 5.01, 4.55
+Tasks: 280 total,   5 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.3 us, 29.1 sy, 54.9 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    136.9 free,  11662.0 used,   4663.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4289.0 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6898348   1.4g  91672 R  85.6   9.2   1:49.18 ray::MapBatches
+ 134674 sree-ha+  35  15 6949660   1.4g  93696 R  78.8   9.1   1:49.38 ray::MapBatches
+ 134673 sree-ha+  35  15 6881048   1.1g  91456 R  76.9   6.8   1:48.67 ray::MapBatches
+ 134794 sree-ha+  35  15 6948220   1.7g  91452 R  63.5  11.2   1:46.03 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 891860 253688 S  24.0   5.5  58:51.67 gnome-shell
+
+top - 08:21:58 up 13:06,  1 user,  load average: 5.70, 5.01, 4.55
+Tasks: 280 total,   1 running, 279 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.8 us, 30.2 sy, 60.3 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    136.9 free,  11662.0 used,   4663.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4289.0 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6862268   1.1g  91452 S  85.4   6.9   1:46.91 ray::MapBatches
+ 134795 sree-ha+  35  15 6864352   1.0g  91672 S  84.5   6.5   1:50.05 ray::MapBatches
+ 134674 sree-ha+  35  15 6868892 977.2m  93696 S  83.5   6.1   1:50.24 ray::MapBatches
+ 134673 sree-ha+  35  15 6877976   1.0g  91456 S  67.0   6.7   1:49.36 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130424  89284 S  19.4   0.8   0:48.57 code
+
+top - 08:21:59 up 13:06,  1 user,  load average: 5.80, 5.04, 4.56
+Tasks: 280 total,   1 running, 279 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 16.7 us, 27.3 sy, 55.8 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    136.9 free,  11662.0 used,   4663.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4289.0 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6877976   1.1g  91456 S  73.8   6.8   1:50.12 ray::MapBatches
+ 134794 sree-ha+  35  15 6862268   1.1g  91452 S  69.9   6.8   1:47.63 ray::MapBatches
+ 134795 sree-ha+  35  15 6864352   1.0g  91672 S  69.9   6.4   1:50.77 ray::MapBatches
+ 134674 sree-ha+  35  15 6868892 981672  93696 S  62.1   6.0   1:50.88 ray::MapBatches
+   1510 sree-ha+  20   0 5726976 891940 253688 S  55.3   5.5  58:52.37 gnome-shell
+
+top - 08:22:00 up 13:06,  1 user,  load average: 5.80, 5.04, 4.56
+Tasks: 280 total,   2 running, 278 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 21.9 us, 23.4 sy, 54.7 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1435.3 free,  10189.3 used,   4837.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5761.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6864352   1.0g  91672 S  76.0   6.3   1:51.56 ray::MapBatches
+ 134673 sree-ha+  35  15 6877976   1.1g  91456 S  64.4   6.8   1:50.79 ray::MapBatches
+ 134794 sree-ha+  35  15 6862268   1.1g  91452 S  60.6   6.8   1:48.26 ray::MapBatches
+ 134674 sree-ha+  35  15 6868892 978924  93696 S  59.6   6.0   1:51.50 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892012 253688 S  50.0   5.5  58:52.89 gnome-shell
+
+top - 08:22:01 up 13:06,  1 user,  load average: 5.80, 5.04, 4.56
+Tasks: 280 total,   1 running, 279 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 34.0 us, 26.5 sy, 38.3 ni,  1.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1435.3 free,  10189.3 used,   4837.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5761.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1510 sree-ha+  20   0 5705616 892012 253688 S  64.1   5.5  58:53.55 gnome-shell
+ 134674 sree-ha+  35  15 6868892 985420  93696 S  54.4   6.0   1:52.06 ray::MapBatches
+ 134795 sree-ha+  35  15 6864352 996.7m  91672 S  47.6   6.2   1:52.05 ray::MapBatches
+ 134673 sree-ha+  35  15 6877976   1.1g  91456 S  44.7   6.8   1:51.25 ray::MapBatches
+ 130278 sree-ha+  20   0 3536588 611604 279548 S  43.7   3.7   1:11.18 firefox
+
+top - 08:22:02 up 13:06,  1 user,  load average: 5.80, 5.04, 4.56
+Tasks: 280 total,   2 running, 278 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 19.8 us, 28.0 sy, 52.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1435.3 free,  10189.3 used,   4837.4 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5761.6 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6877976   1.0g  91456 S  67.0   6.7   1:51.94 ray::MapBatches
+ 134794 sree-ha+  35  15 6862268   1.1g  91452 S  62.1   6.9   1:49.35 ray::MapBatches
+ 134795 sree-ha+  35  15 6864352   1.0g  91672 S  61.2   6.3   1:52.68 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892012 253688 S  60.2   5.5  58:54.17 gnome-shell
+ 134674 sree-ha+  35  15 6868892 973824  93696 S  60.2   6.0   1:52.68 ray::MapBatches
+
+top - 08:22:03 up 13:06,  1 user,  load average: 5.80, 5.04, 4.56
+Tasks: 280 total,   2 running, 278 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.1 us, 43.9 sy, 27.0 ni,  4.1 id,  0.0 wa,  0.0 hi,  1.0 si,  0.0 st
+MiB Mem :  15950.9 total,   2312.2 free,   8991.5 used,   5158.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6959.5 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1510 sree-ha+  20   0 5726960 892012 253688 S  60.6   5.5  58:54.80 gnome-shell
+ 134794 sree-ha+  35  15 6862268   1.1g  91452 S  55.8   6.8   1:49.93 ray::MapBatches
+ 134674 sree-ha+  35  15 6866844 587908  93696 S  52.9   3.6   1:53.23 ray::MapBatches
+ 134795 sree-ha+  35  15 6862344 660840  91672 S  50.0   4.0   1:53.20 ray::MapBatches
+ 134673 sree-ha+  35  15 6873880 763260  91460 S  45.2   4.7   1:52.41 ray::MapBatches
+
+top - 08:22:04 up 13:06,  1 user,  load average: 5.90, 5.07, 4.57
+Tasks: 280 total,   1 running, 279 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 35.6 us, 37.8 sy, 26.4 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   2312.2 free,   8991.5 used,   5158.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6959.5 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1510 sree-ha+  20   0 5726960 892012 253688 S  60.0   5.5  58:55.43 gnome-shell
+ 134795 sree-ha+  35  15 6862344 543848  91672 S  55.2   3.3   1:53.78 ray::MapBatches
+ 134674 sree-ha+  35  15 6866844 556120  93696 S  52.4   3.4   1:53.78 ray::MapBatches
+ 134794 sree-ha+  35  15 6862268   1.1g  91452 S  47.6   6.8   1:50.43 ray::MapBatches
+ 134673 sree-ha+  35  15 6873880 543452  91460 S  46.7   3.3   1:52.90 ray::MapBatches
+
+top - 08:22:05 up 13:06,  1 user,  load average: 5.90, 5.07, 4.57
+Tasks: 280 total,   5 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.2 us, 40.0 sy, 34.1 ni,  1.2 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15950.9 total,   2312.2 free,   8991.5 used,   5158.3 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6959.5 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6873880 828492  91460 R  72.6   5.1   1:53.67 ray::MapBatches
+ 134674 sree-ha+  35  15 6866844 744332  93696 R  65.1   4.6   1:54.47 ray::MapBatches
+ 134795 sree-ha+  35  15 6862344 813468  91672 R  65.1   5.0   1:54.47 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 892012 253688 S  52.8   5.5  58:55.99 gnome-shell
+ 134794 sree-ha+  35  15 6859236 861908  91452 S  51.9   5.3   1:50.98 ray::MapBatches
+
+top - 08:22:06 up 13:06,  1 user,  load average: 5.90, 5.07, 4.57
+Tasks: 280 total,   5 running, 275 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.6 us, 48.2 sy, 40.2 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1656.5 free,   9535.9 used,   5269.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6415.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6859236 664260  91452 S  84.9   4.1   1:51.88 ray::MapBatches
+ 134674 sree-ha+  35  15 6866844   1.0g  93696 R  80.2   6.4   1:55.32 ray::MapBatches
+ 134795 sree-ha+  35  15 6862344 998.6m  91672 R  78.3   6.3   1:55.30 ray::MapBatches
+ 134673 sree-ha+  35  15 6873880   1.0g  91460 R  77.4   6.4   1:54.49 ray::MapBatches
+   1510 sree-ha+  20   0 5726960 892012 253688 S  17.9   5.5  58:56.18 gnome-shell
+
+top - 08:22:07 up 13:06,  1 user,  load average: 5.90, 5.07, 4.57
+Tasks: 280 total,   4 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.1 us, 44.9 sy, 45.4 ni,  0.3 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st
+MiB Mem :  15950.9 total,   1656.5 free,   9535.9 used,   5269.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6415.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6866844   1.2g  93696 R  86.4   7.7   1:56.21 ray::MapBatches
+ 134673 sree-ha+  35  15 6873880   1.2g  91460 S  83.5   7.8   1:55.35 ray::MapBatches
+ 134795 sree-ha+  35  15 6862344   1.2g  91672 S  81.6   7.7   1:56.14 ray::MapBatches
+ 134794 sree-ha+  35  15 6859236 822060  91452 R  78.6   5.0   1:52.69 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 212292  86528 S   8.7   1.3   0:10.86 python
+
+top - 08:22:08 up 13:06,  1 user,  load average: 6.23, 5.16, 4.60
+Tasks: 280 total,   1 running, 279 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 10.0 us, 35.1 sy, 54.6 ni,  0.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1656.5 free,   9535.9 used,   5269.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   6415.1 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6866844   1.3g  93696 S  82.2   8.2   1:57.09 ray::MapBatches
+ 134673 sree-ha+  35  15 6873880 976392  91460 S  78.5   6.0   1:56.19 ray::MapBatches
+ 134794 sree-ha+  35  15 6859236   1.2g  91452 S  75.7   7.6   1:53.50 ray::MapBatches
+ 134795 sree-ha+  35  15 6862344 967240  91672 S  72.9   5.9   1:56.92 ray::MapBatches
+ 133780 sree-ha+  20   0  461576 124392  47416 S  10.3   0.8   0:08.58 python3
+
+top - 08:22:09 up 13:06,  1 user,  load average: 6.23, 5.16, 4.60
+Tasks: 280 total,   1 running, 279 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.4 us, 28.7 sy, 58.9 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    882.3 free,  10309.7 used,   5270.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5641.2 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6862344   1.3g  91672 S  86.7   8.5   1:57.83 ray::MapBatches
+ 134794 sree-ha+  35  15 6859236 812108  91452 S  82.9   5.0   1:54.37 ray::MapBatches
+ 134674 sree-ha+  35  15 6866844   1.1g  93696 S  76.2   7.3   1:57.89 ray::MapBatches
+ 134673 sree-ha+  35  15 6873880   1.1g  91460 S  73.3   7.1   1:56.96 ray::MapBatches
+   1510 sree-ha+  20   0 5705616 891940 253688 S  14.3   5.5  58:56.39 gnome-shell
+
+top - 08:22:11 up 13:06,  1 user,  load average: 6.23, 5.16, 4.60
+Tasks: 280 total,   2 running, 278 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.1 us, 35.3 sy, 57.1 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    882.3 free,  10309.7 used,   5270.0 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5641.2 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6862344   1.0g  91672 S  90.4   6.7   1:58.77 ray::MapBatches
+ 134674 sree-ha+  35  15 6866844   1.3g  93696 R  88.5   8.3   1:58.81 ray::MapBatches
+ 134673 sree-ha+  35  15 6873880 840940  91460 S  84.6   5.1   1:57.84 ray::MapBatches
+ 134794 sree-ha+  35  15 6859236   1.2g  91452 S  84.6   8.0   1:55.25 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 212532  86528 S   5.8   1.3   0:11.04 python
+
+top - 08:22:12 up 13:06,  1 user,  load average: 6.23, 5.16, 4.60
+Tasks: 280 total,   2 running, 278 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.6 us, 40.1 sy, 51.3 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1108.5 free,  10083.4 used,   5270.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5867.5 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6866844   1.0g  93696 S  87.6   6.7   1:59.73 ray::MapBatches
+ 134795 sree-ha+  35  15 6917904   1.2g  91672 R  83.8   7.8   1:59.65 ray::MapBatches
+ 134673 sree-ha+  35  15 6873880   1.1g  91460 S  81.9   7.3   1:58.70 ray::MapBatches
+ 134794 sree-ha+  35  15 6859236 823904  91452 S  81.0   5.0   1:56.10 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 212532  86528 S   5.7   1.3   0:11.10 python
+
+top - 08:22:13 up 13:06,  1 user,  load average: 6.23, 5.16, 4.60
+Tasks: 280 total,   3 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.3 us, 33.7 sy, 58.7 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1108.5 free,  10083.4 used,   5270.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5867.5 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6863328   1.1g  91672 S  93.2   7.4   2:00.61 ray::MapBatches
+ 134794 sree-ha+  35  15 6859236   1.1g  91452 S  88.3   7.3   1:57.01 ray::MapBatches
+ 134673 sree-ha+  35  15 6861404 999.6m  91460 S  83.5   6.3   1:59.56 ray::MapBatches
+ 134674 sree-ha+  35  15 6939852   1.2g  93696 R  80.6   8.0   2:00.56 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 212532  86528 S   4.9   1.3   0:11.15 python
+
+top - 08:22:14 up 13:06,  1 user,  load average: 6.13, 5.15, 4.61
+Tasks: 280 total,   1 running, 279 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.2 us, 41.2 sy, 46.3 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1108.5 free,  10083.4 used,   5270.1 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5867.5 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6861404   1.2g  91460 S  84.5   7.8   2:00.43 ray::MapBatches
+ 134795 sree-ha+  35  15 6863328   1.5g  91672 S  77.7   9.7   2:01.41 ray::MapBatches
+ 134674 sree-ha+  35  15 6866844   1.2g  93696 S  76.7   7.8   2:01.35 ray::MapBatches
+ 134794 sree-ha+  35  15 6860220   1.0g  91452 S  67.0   6.5   1:57.70 ray::MapBatches
+ 133780 sree-ha+  20   0  469768 124448  47416 S  16.5   0.8   0:08.81 python3
+
+top - 08:22:15 up 13:07,  1 user,  load average: 6.13, 5.15, 4.61
+Tasks: 280 total,   2 running, 278 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.8 us, 64.1 sy, 28.3 ni,  0.5 id,  0.2 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    173.4 free,  11516.1 used,   4772.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4434.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6926252   1.7g  91672 R  86.7  10.7   2:02.32 ray::MapBatches
+ 134673 sree-ha+  35  15 6861404   1.4g  91460 S  82.9   8.8   2:01.30 ray::MapBatches
+ 134794 sree-ha+  35  15 6860220   1.1g  91452 S  81.0   7.4   1:58.55 ray::MapBatches
+ 134674 sree-ha+  35  15 6866844   1.4g  93696 S  79.0   8.7   2:02.18 ray::MapBatches
+ 134628 sree-ha+  20   0 4115072 212544  86528 S   8.6   1.3   0:11.28 python
+
+top - 08:22:16 up 13:07,  1 user,  load average: 6.13, 5.15, 4.61
+Tasks: 280 total,   3 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.1 us, 52.2 sy, 42.2 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,    173.4 free,  11516.1 used,   4772.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4434.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134673 sree-ha+  35  15 6932544   1.6g  91460 R  93.1  10.3   2:02.25 ray::MapBatches
+ 134674 sree-ha+  35  15 6866844   1.6g  93696 S  92.2  10.1   2:03.12 ray::MapBatches
+ 134795 sree-ha+  35  15 6916480   1.1g  91672 R  91.2   7.0   2:03.25 ray::MapBatches
+ 134794 sree-ha+  35  15 6860220   1.4g  91452 S  85.3   9.3   1:59.42 ray::MapBatches
+ 134085 sree-ha+  20   0 2227588 126320  48760 S   5.9   0.8   0:05.96 ray::DashboardA
+
+top - 08:22:17 up 13:07,  1 user,  load average: 6.13, 5.15, 4.61
+Tasks: 280 total,   4 running, 276 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.9 us, 33.2 sy, 60.9 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,    173.4 free,  11516.1 used,   4772.5 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4434.8 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134674 sree-ha+  35  15 6917520   1.1g  93696 R  85.4   7.2   2:04.00 ray::MapBatches
+ 134794 sree-ha+  35  15 6932644   1.6g  91452 R  85.4  10.4   2:00.30 ray::MapBatches
+ 134673 sree-ha+  35  15 6883160   1.0g  91460 S  83.5   6.6   2:03.11 ray::MapBatches
+ 134795 sree-ha+  35  15 6865376   1.1g  91672 S  80.6   6.8   2:04.08 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130532  89284 S  15.5   0.8   0:49.98 code
+
+top - 08:22:18 up 13:07,  1 user,  load average: 6.13, 5.15, 4.61
+Tasks: 280 total,   1 running, 279 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.2 us, 25.5 sy, 69.6 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+MiB Mem :  15950.9 total,   1783.0 free,  10244.5 used,   4434.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5706.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6878040   1.1g  91452 S  90.2   7.0   2:01.22 ray::MapBatches
+ 134795 sree-ha+  35  15 6865376   1.0g  91672 S  87.3   6.7   2:04.97 ray::MapBatches
+ 134674 sree-ha+  35  15 6868892   1.1g  93696 S  83.3   7.0   2:04.85 ray::MapBatches
+ 134673 sree-ha+  35  15 6883160   1.0g  91460 S  68.6   6.5   2:03.81 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130556  89284 S  29.4   0.8   0:50.28 code
+
+top - 08:22:19 up 13:07,  1 user,  load average: 6.04, 5.15, 4.61
+Tasks: 280 total,   3 running, 277 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.2 us, 26.7 sy, 69.6 ni,  0.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15950.9 total,   1783.0 free,  10244.5 used,   4434.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5706.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134795 sree-ha+  35  15 6865376   1.1g  91672 S  91.1   6.8   2:05.89 ray::MapBatches
+ 134673 sree-ha+  35  15 6883160   1.0g  91460 S  89.1   6.6   2:04.71 ray::MapBatches
+ 134674 sree-ha+  35  15 6868892   1.1g  93696 S  83.2   7.1   2:05.69 ray::MapBatches
+ 134794 sree-ha+  35  15 6878040   1.1g  91452 S  79.2   7.0   2:02.02 ray::MapBatches
+ 112356 sree-ha+  20   0 1447.8g 130572  89284 S  28.7   0.8   0:50.57 code
+
+top - 08:22:20 up 13:07,  1 user,  load average: 6.04, 5.15, 4.61
+Tasks: 280 total,   1 running, 279 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.8 us, 26.5 sy, 61.4 ni,  9.1 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st
+MiB Mem :  15950.9 total,   1783.0 free,  10244.5 used,   4434.7 buff/cache
+MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5706.4 avail Mem
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 134794 sree-ha+  35  15 6878040   1.1g  91452 S  91.2   7.0   2:02.95 ray::MapBatches
+ 134674 sree-ha+  35  15 6868892   1.1g  93696 S  88.2   6.9   2:06.59 ray::MapBatches
+ 134673 sree-ha+  35  15 6883160   1.0g  91460 S  75.5   6.5   2:05.48 ray::MapBatches
+ 134795 sree-ha+  35  15 6863840   1.1g  91672 S  37.3   6.8   2:06.27 ray::IDLE
+ 112356 sree-ha+  20   0 1447.8g 130584  89284 S  33.3   0.8   0:50.91 code

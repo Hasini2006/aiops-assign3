@@ -1,0 +1,69 @@
+/home/sree-hasini/Desktop/practice/prac-venv/lib/python3.12/site-packages/pyspark/sql/pandas/functions.py:777: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+/home/sree-hasini/Desktop/practice/prac-venv/lib/python3.12/site-packages/pyspark/sql/pandas/typehints.py:60: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+36 trip files, 128,202,548 rows, lookup: taxi_zone_lookup.csv
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/home/sree-hasini/Desktop/practice/prac-venv/lib/python3.12/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/10/05 08:06:13 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/10/05 08:06:38 WARN DAGScheduler: Broadcasting large task binary with size 1009.0 KiB
+  ...      30 s elapsed | top: CPU  98.0 %, memory  7.99 GiB
+  ...      60 s elapsed | top: CPU  99.3 %, memory  9.34 GiB
+  ...      90 s elapsed | top: CPU  99.8 %, memory  8.35 GiB
+  ...     120 s elapsed | top: CPU  99.5 %, memory  8.99 GiB
+  ...     150 s elapsed | top: CPU  99.5 %, memory  9.02 GiB
+  ...     180 s elapsed | top: CPU  99.8 %, memory  9.03 GiB
+26/10/05 08:09:27 WARN DAGScheduler: Broadcasting large task binary with size 1272.7 KiB
+  ...     210 s elapsed | top: CPU 100.0 %, memory 10.61 GiB
+  ...     240 s elapsed | top: CPU  99.8 %, memory 10.54 GiB
+  ...     270 s elapsed | top: CPU  99.3 %, memory 10.49 GiB
+  ...     300 s elapsed | top: CPU 100.0 %, memory 10.49 GiB
+  ...     330 s elapsed | top: CPU 100.0 %, memory 10.51 GiB
+  ...     360 s elapsed | top: CPU  99.8 %, memory 10.47 GiB
+  ...     390 s elapsed | top: CPU 100.0 %, memory 10.48 GiB
+  ...     420 s elapsed | top: CPU  99.8 %, memory 10.50 GiB
+  ...     450 s elapsed | top: CPU  99.8 %, memory 10.50 GiB
+  ...     480 s elapsed | top: CPU  99.8 %, memory 10.51 GiB
+  ...     510 s elapsed | top: CPU  99.8 %, memory 10.50 GiB
+  ...     540 s elapsed | top: CPU  99.5 %, memory 10.52 GiB
+Pipeline finished. Running the UDF benchmark (not part of the timed pipeline) ...
+
+================================================================================
+ SPARK BENCHMARK RESULT    PySpark 4.2.0, 2 workers x 2 cores, 2g each
+================================================================================
+ Input  : 36 files, 128,202,548 rows
+ Output : 105,886,585 rows -> output/spark/
+
+ 1) EXECUTION TIME (wall-clock, ingestion -> export)
+      total              :    564.87 s   = 9 min 25 s
+
+ 2) RESOURCE UTILISATION (from `top -b -d 1`, 542 samples, log: output/spark_top.log)
+      peak CPU           :     100.0 %   of 4 cores
+      mean CPU           :      97.8 %
+      memory before run  :      5.28 GiB
+      peak memory used   :     10.61 GiB of 15.58 GiB (+5.33 GiB over before-run)
+      top output at the moment of peak memory:
+        top - 08:10:11 up 12:54,  1 user,  load average: 6.48, 4.76, 3.76
+        Tasks: 257 total,   6 running, 251 sleeping,   0 stopped,   0 zombie
+        %Cpu(s): 92.7 us,  7.3 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+        MiB Mem :  15950.9 total,    170.4 free,  10863.6 used,   5533.4 buff/cache
+        MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   5087.3 avail Mem
+            PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+         131422 sree-ha+  20   0 6034840   2.5g  24736 S 131.4  15.9   6:08.25 java
+         131433 sree-ha+  20   0 6082200   2.5g  24764 S 124.8  15.8   6:05.55 java
+         112300 sree-ha+  20   0 1449.7g 472960 174648 R  97.1   2.9   3:40.84 code
+         132385 sree-ha+  20   0   70216  53400   6248 R  15.2   0.3   0:05.79 python
+         132382 sree-ha+  20   0   70216  53400   6248 R  13.3   0.3   0:05.83 python
+
+ 3) PYTHON UDF OVERHEAD (2,000,000 rows held in memory, median of 3 runs)
+      variant                     time (s)  UDF cost (s)  cost per 1M rows (s)
+      baseline_no_udf                 1.17             -                     -
+      native_spark_expression         1.56          0.40                 0.199
+      python_udf                      3.95          2.78                 1.391
+      pandas_udf                      2.77          1.61                 0.804
+================================================================================
+ (the same numbers are saved in output/spark_metrics.json)

@@ -1,0 +1,85 @@
+36 trip files, 128,202,548 rows, lookup: taxi_zone_lookup.csv
+2026-10-05 08:19:30,851	INFO worker.py:1833 -- Connecting to existing Ray cluster at address: 192.168.64.2:6379...
+2026-10-05 08:19:30,885	INFO worker.py:2015 -- Connected to Ray cluster. View the dashboard at [1m[32mhttp://127.0.0.1:8265 [39m[22m
+2026-10-05 08:19:33,237	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPfsBBKhpoohBmHLQ79_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:19:33,237	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPfsBBKhpoohBmHLQ79_0: InputDataBuffer[Input] -> TaskPoolMapOperator[ReadCSV] -> TaskPoolMapOperator[MapBatches(normalize_zone_names)]
+2026-10-05 08:19:33,245	WARNING __init__.py:28 -- Progress bars disabled. To enable, set `ray.data.DataContext.get_current().enable_progress_bars = True`.
+2026-10-05 08:19:36,297	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPfsBBKhpoohBmHLQ79_0 execution finished in 3.06 seconds
+2026-10-05 08:19:36,314	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPfxAbyyhBLA0tL2d98_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:19:36,314	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPfxAbyyhBLA0tL2d98_0: InputDataBuffer[Input] -> TaskPoolMapOperator[MapBatches(load_and_cleanse_file)->MapBatches(join_zones)->MapBatches(add_speed)->MapBatches(enforce_output_schema)->Write]
+  ...      30 s elapsed | top: CPU  99.0 %, memory 10.01 GiB
+  ...      60 s elapsed | top: CPU  99.8 %, memory 10.90 GiB
+  ...      90 s elapsed | top: CPU 100.0 %, memory 10.22 GiB
+  ...     120 s elapsed | top: CPU  99.5 %, memory  9.68 GiB
+  ...     150 s elapsed | top: CPU  99.0 %, memory  9.95 GiB
+2026-10-05 08:22:20,961	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPfxAbyyhBLA0tL2d98_0 execution finished in 164.65 seconds
+2026-10-05 08:22:21,173	INFO dataset.py:6254 -- Data sink Parquet finished. 105886585 rows and 17.2GiB data written.
+Pipeline finished. Running the UDF benchmark (not part of the timed pipeline) ...
+2026-10-05 08:22:21,304	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPk8ZpMOgD1XROIPpt6_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:22:21,304	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPk8ZpMOgD1XROIPpt6_0: InputDataBuffer[Input] -> TaskPoolMapOperator[MapBatches(load_slice)]
+2026-10-05 08:22:25,958	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPk8ZpMOgD1XROIPpt6_0 execution finished in 4.65 seconds
+2026-10-05 08:22:26,102	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPkG6zlOwUuUtdZ3v52_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:22:26,102	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPkG6zlOwUuUtdZ3v52_0: InputDataBuffer[Input] -> TaskPoolMapOperator[MapBatches(identity)]
+2026-10-05 08:22:27,602	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPkG6zlOwUuUtdZ3v52_0 execution finished in 1.50 seconds
+2026-10-05 08:22:27,730	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPkIfRRG4cvQCjNCSDt_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:22:27,731	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPkIfRRG4cvQCjNCSDt_0: InputDataBuffer[Input] -> TaskPoolMapOperator[MapBatches(identity)]
+2026-10-05 08:22:28,741	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPkIfRRG4cvQCjNCSDt_0 execution finished in 1.01 seconds
+2026-10-05 08:22:28,780	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPkKKiep3occV2AMJRW_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:22:28,780	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPkKKiep3occV2AMJRW_0: InputDataBuffer[Input] -> TaskPoolMapOperator[MapBatches(identity)]
+2026-10-05 08:22:29,578	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPkKKiep3occV2AMJRW_0 execution finished in 0.80 seconds
+  UDF benchmark: baseline_no_udf       1.06 s
+2026-10-05 08:22:29,666	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPkLiZmFz8UnR1wM5oO_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:22:29,666	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPkLiZmFz8UnR1wM5oO_0: InputDataBuffer[Input] -> TaskPoolMapOperator[MapBatches(add_speed)]
+2026-10-05 08:22:31,174	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPkLiZmFz8UnR1wM5oO_0 execution finished in 1.51 seconds
+2026-10-05 08:22:31,277	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPkOFiDWR9CifTMZlHT_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:22:31,277	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPkOFiDWR9CifTMZlHT_0: InputDataBuffer[Input] -> TaskPoolMapOperator[MapBatches(add_speed)]
+2026-10-05 08:22:32,530	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPkOFiDWR9CifTMZlHT_0 execution finished in 1.25 seconds
+2026-10-05 08:22:32,590	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPkQJnIUFIXT00MNwxq_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:22:32,590	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPkQJnIUFIXT00MNwxq_0: InputDataBuffer[Input] -> TaskPoolMapOperator[MapBatches(add_speed)]
+2026-10-05 08:22:33,682	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPkQJnIUFIXT00MNwxq_0 execution finished in 1.09 seconds
+  UDF benchmark: python_rowwise        1.31 s
+2026-10-05 08:22:33,712	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPkS5RHfRbODwNldpfp_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:22:33,712	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPkS5RHfRbODwNldpfp_0: InputDataBuffer[Input] -> TaskPoolMapOperator[MapBatches(add_speed_numpy)]
+2026-10-05 08:22:34,120	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPkS5RHfRbODwNldpfp_0 execution finished in 0.41 seconds
+2026-10-05 08:22:34,153	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPkSmN9q9Fn52YQeQ49_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:22:34,154	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPkSmN9q9Fn52YQeQ49_0: InputDataBuffer[Input] -> TaskPoolMapOperator[MapBatches(add_speed_numpy)]
+2026-10-05 08:22:34,644	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPkSmN9q9Fn52YQeQ49_0 execution finished in 0.49 seconds
+2026-10-05 08:22:34,684	INFO streaming_executor.py:214 -- Starting execution of Dataset dataset_034aPkTcISI7gSizTolXC2_0. Full logs are in /tmp/ray/session_2026-10-05_08-18-28_992109_133741/logs/ray-data
+2026-10-05 08:22:34,684	INFO streaming_executor.py:215 -- Execution plan of Dataset dataset_034aPkTcISI7gSizTolXC2_0: InputDataBuffer[Input] -> TaskPoolMapOperator[MapBatches(add_speed_numpy)]
+2026-10-05 08:22:35,126	INFO streaming_executor.py:365 -- ✔️  Dataset dataset_034aPkTcISI7gSizTolXC2_0 execution finished in 0.44 seconds
+  UDF benchmark: numpy_vectorized      0.47 s
+
+================================================================================
+ RAY BENCHMARK RESULT    Ray 2.58.0, 2 worker nodes, 4 CPUs in total
+================================================================================
+ Input  : 36 files, 128,202,548 rows
+ Output : 105,886,585 rows -> output/ray/
+
+ 1) EXECUTION TIME (wall-clock, ingestion -> export)
+      total              :    168.27 s   = 2 min 48 s
+
+ 2) RESOURCE UTILISATION (from `top -b -d 1`, 162 samples, log: output/ray_top.log)
+      peak CPU           :     100.0 %   of 4 cores
+      mean CPU           :      97.8 %
+      memory before run  :      5.45 GiB
+      peak memory used   :     11.44 GiB of 15.58 GiB (+5.99 GiB over before-run)
+      top output at the moment of peak memory:
+        top - 08:19:58 up 13:04,  1 user,  load average: 3.60, 4.53, 4.35
+        Tasks: 278 total,   4 running, 274 sleeping,   0 stopped,   0 zombie
+        %Cpu(s): 15.9 us, 54.5 sy, 29.2 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st
+        MiB Mem :  15950.9 total,    860.8 free,  11716.0 used,   3895.4 buff/cache
+        MiB Swap:   4096.0 total,   4095.5 free,      0.5 used.   4235.0 avail Mem
+            PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+         134674 sree-ha+  35  15 6780476   1.5g  91840 R  83.5   9.4   0:16.38 ray::MapBatches
+         134673 sree-ha+  35  15 6697152   1.4g  89792 S  79.6   9.3   0:16.12 ray::MapBatches
+         134795 sree-ha+  35  15 6736948   1.5g  89784 R  77.7   9.6   0:16.33 ray::MapBatches
+         134794 sree-ha+  35  15 6696980   1.4g  89788 S  61.2   8.9   0:15.44 ray::MapBatches
+           1510 sree-ha+  20   0 5705616 892224 254008 S  33.0   5.5  58:37.85 gnome-shell
+
+ 3) PYTHON UDF OVERHEAD (2,000,000 rows held in memory, median of 3 runs)
+      variant                     time (s)  UDF cost (s)  cost per 1M rows (s)
+      baseline_no_udf                 1.06             -                     -
+      python_rowwise                  1.31          0.25                 0.127
+      numpy_vectorized                0.47         -0.59                -0.294
+================================================================================
+ (the same numbers are saved in output/ray_metrics.json)

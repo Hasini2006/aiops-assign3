@@ -1,0 +1,8 @@
+# Versions(Python 3.12, Java 21).
+pyspark==4.2.0            
+ray[data,default]==2.59.0
+pyarrow==25.0.1          
+pandas==2.3.3             
+numpy>=2.0
+psutil>=5.9               
+matplotlib>=3.8          

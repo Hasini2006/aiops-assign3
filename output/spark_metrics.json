@@ -1,0 +1,27 @@
+{
+  "framework": "spark",
+  "engine": "PySpark 4.2.0",
+  "cluster": "2 workers x 2 cores, 2g each",
+  "files": 36,
+  "rows_in": 128202548,
+  "rows_out": 105886585,
+  "total_seconds": 564.87,
+  "machine_cores": 4,
+  "machine_ram_gib": 15.58,
+  "top_samples": 542,
+  "peak_cpu_percent": 100.0,
+  "mean_cpu_percent": 97.8,
+  "ram_before_gib": 5.28,
+  "peak_ram_gib": 10.61,
+  "peak_ram_increase_gib": 5.33,
+  "top_log": "output/spark_top.log",
+  "udf_benchmark": {
+    "rows": 2000000,
+    "seconds_median_of_3": {
+      "baseline_no_udf": 1.166,
+      "native_spark_expression": 1.563,
+      "python_udf": 3.949,
+      "pandas_udf": 2.775
+    }
+  }
+}

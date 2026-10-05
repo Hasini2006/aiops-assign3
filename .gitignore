@@ -1,0 +1,10 @@
+data/
+output/spark/
+output/ray/
+logs/*
+!logs/spark_run.txt
+!logs/ray_run.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
